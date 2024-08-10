@@ -1,7 +1,7 @@
 # Metastructure
 
-[Home]
+[Home](https://github.com/karmaniverous/metastructure/wiki)
 
 # Getting Started
 
-[Installation]
+[Template Repo]
