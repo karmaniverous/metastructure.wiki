@@ -56,9 +56,9 @@ BUT...
 
 - You can use the same config to drive the generation of related assets like GitHub Actions workflows, Dockerfiles, etc.
 
-**_Do you need to create unique resources that are intrinsically DRY?_** No problem, and no template required: just write boring old Terraform code, which can live right alongside the Metastructure output and still leverage much of its configuration.
+- **_Do you need to create unique resources that are intrinsically DRY?_** No problem, and no template required: just write boring old Terraform code, which can live right alongside the Metastructure output and still leverage much of its configuration.
 
-**_Do you need to deploy to multiple accounts and manage authentication profiles in an SSO environment?_** No problem: when you run `terraform apply` THROUGH Metastructure, it will generate appropriate providers, get you authenticated, and deploy resources to EVERY account with a SINGLE command.
+- **_Do you need to deploy to multiple accounts and manage authentication profiles in an SSO environment?_** No problem: when you run `terraform apply` THROUGH Metastructure, it will generate appropriate providers, get you authenticated, and deploy resources to EVERY account with a SINGLE command.
 
 Despite its power, Metastructure is a very simple tool. It doesn't try to replace or encapsulate Terraform, and it doesn't impose any particular structure on your project beyond the relationships already intrinsic to things like accounts, OUs, and SSO permission sets.
 
