@@ -10,6 +10,8 @@
 
 [Metastructure Config](https://github.com/karmaniverous/metastructure/wiki/Metastructure-Config)
 
+[Handlebars Templates](https://github.com/karmaniverous/metastructure/wiki/Handlebars-Templates)
+
 ### Template Repo
 
 [Template Repository](https://github.com/karmaniverous/metastructure/wiki/Template-Repository)
