@@ -20,7 +20,7 @@ Since the goal is to produce a reference implementation that you can put to work
 
 ## The High-Level View
 
-The whole point of using Terraform is to generate very safe, rather WET code from a configuration document and a set of Handlebars templates that are very DRY indeed!
+The whole point of using Terraform is to generate very safe, rather [WET](https://en.wikipedia.org/wiki/Don%27t_repeat_yourself) code from a configuration document and a set of Handlebars templates that are very [DRY](https://en.wikipedia.org/wiki/Don%27t_repeat_yourself) indeed!
 
 - **_Why generate WET code?_** Because Terraform code in general is just not very DRY. If you're creating similar resources in multiple accounts, you'll have to specify them in multiple places with different providers. If you want to alter that pattern, you'll have to change it the SAME way EVERYWHERE. Sooner or later, that's a recipe for disaster... but in Terraform-land, it's just how things work.
 
