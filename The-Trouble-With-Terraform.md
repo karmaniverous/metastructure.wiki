@@ -1,3 +1,12 @@
+##Contents
+
+<!-- toc -->
+
+- [Terragrunt, Terraspace, etc.](#terragrunt-terraspace-etc)
+- [Metastructure to the Rescue](#metastructure-to-the-rescue)
+
+<!-- tocstop -->
+
 [Terraform](https://www.terraform.io/) encapsulates the [AWS Cloud Control API](https://aws.amazon.com/cloudcontrolapi/). Also other cloud providers, but for now Metastructure focuses on AWS.
 
 This encapsulation isn't perfect, but it is VERY good. When you use Terraform, you rarely have to think about the underlying API calls. Linter & IDE support allow you to focus on the Terraform code as if it were the only thing that mattered. Think TypeScript: you rarely have to think about the underlying JavaScript!

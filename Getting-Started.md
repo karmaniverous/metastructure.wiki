@@ -1,3 +1,15 @@
+
+
+<!-- toc -->
+
+- [Assumptions](#assumptions)
+- [Project Structure](#project-structure)
+  * [.metastructure.yml](#metastructureyml)
+  * [Project Config File](#project-config-file)
+  * [license-checker-config.json](#license-checker-configjson)
+
+<!-- tocstop -->
+
 Metastructure is a Node.js package, so you'll need to have Node.js installed on your system. You can download it [here](https://nodejs.org/) or MUCH better use [NVM](https://www.freecodecamp.org/news/node-version-manager-nvm-install-guide/).
 
 Metastructure expects your Terraform project to be embedded in an NPM package. For best results, just [clone the Metastructure Template](https://github.com/new?template_name=metastructure-template)!

@@ -1,0 +1,22 @@
+{
+  "name": "metastructure.wiki",
+  "version": "0.0.0",
+  "description": "Metastructure Wiki",
+  "main": "index.js",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/karmaniverous/metastructure.wiki.git"
+  },
+  "author": "Jason Williscroft",
+  "license": "BSD-3-Clause",
+  "bugs": {
+    "url": "https://github.com/karmaniverous/metastructure.wiki/issues"
+  },
+  "homepage": "https://github.com/karmaniverous/metastructure.wiki#readme",
+  "devDependencies": {
+    "markdown-toc": "^1.2.0"
+  },
+  "scripts": {
+    "toc": "powershell -Command \"git ls-files -co --exclude-standard --full-name -- '*.md' | ForEach-Object { $fullPath = Resolve-Path $_; Write-Output $('Processing ' + $fullPath); npx markdown-toc -i $fullPath; }\""
+  }
+}
