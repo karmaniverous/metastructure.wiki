@@ -74,7 +74,7 @@ accounts:
     email: karmaniverous+{{#if organization.tokens.namespace}}{{organization.tokens.namespace}}-{{/if}}dev@gmail.com
 ```
 
-Thanks to the [Config Recursion](#config-recursion) feature described above, the `dev` account email will resolve to `karmaniverous+metastructure-001@gmail.com`.
+Thanks to [Config Recursion](https://github.com/karmaniverous/metastructure/wiki/Running-Metastructure#config-recursion), the `dev` account email will resolve to `karmaniverous+metastructure-001@gmail.com`.
 
 Organization tokens can be used throughout your configuration to provide a single source of truth for values that are used in multiple places.
 
