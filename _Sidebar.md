@@ -20,4 +20,4 @@
 
 [Setting Up Your Dev Environment](https://github.com/karmaniverous/metastructure/wiki/Setting-Up-Your-Dev-Environment)
 
-[Hello Enterprise!](https://github.com/karmaniverous/metastructure/wiki/Hello-Enterprise)
+[Hello, Enterprise!](https://github.com/karmaniverous/metastructure/wiki/Hello,-Enterprise!)

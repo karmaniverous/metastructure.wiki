@@ -44,6 +44,6 @@ So: small surprise, this will take some doing. Follow these steps to get started
 
 1. Work through [Setting Up Your Dev Environment](https://github.com/karmaniverous/metastructure/wiki/Setting-Up-Your-Dev-Environment) to get your development environment ready to work with the [Metastructure Template Repo](https://github.com/karmaniverous/metastructure-template).
 
-1. Follow the steps in [Hello, Enterprise!](https://github.com/karmaniverous/metastructure/wiki/Hello-Enterprise) to stand up a multi-account AWS Organization—complete with important enterprise features like SSO and CloudTrail audit logging—in about 20 minutes.
+1. Follow the steps in [Hello, Enterprise!](https://github.com/karmaniverous/metastructure/wiki/Hello,-Enterprise!) to stand up a multi-account AWS Organization—complete with important enterprise features like SSO and CloudTrail audit logging—in about 20 minutes.
 
 From that point, you're on your own... but you aren't ALONE. [Open a discussion](https://github.com/karmaniverous/metastructure/discussions) and tell me how it's going!
