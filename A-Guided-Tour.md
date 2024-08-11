@@ -3,7 +3,47 @@
 <!-- toc -->
 
 - [A Guided Tour](#a-guided-tour)
+- [The High-Level View](#the-high-level-view)
+- [What's in the Box?](#whats-in-the-box)
 
 <!-- tocstop -->
 
 ## A Guided Tour
+
+The [Metastructure Template Repo](https://github.com/karmaniverous/metastructure-template) is implemented as an NPM package.
+
+This is an unusual choice for a Terraform project. Terraform itself doesn't require it, and while Metastructure is an NPM package, it could easily be installed globally and used in any project context that supports Node.js.
+
+So why an NPM package? In brief, because any infrastructure project is about WAY more than Terraform! You need to release version-controlled code according to some well-defined SDLC and perform other tasks that are best managed within the context of SOME kind of package manager.
+
+Since the goal is to produce a reference implementation that you can put to work right out of the box, we've chosen NPM as the box. This way, you can clone the repo, install your dependencies, and start building infrastructure right away!
+
+## The High-Level View
+
+The whole point of using Terraform is to generate very safe, rather WET code from a configuration document and a set of Handlebars templates that are very DRY indeed!
+
+**_Why generate WET code?_** Because Terraform code in general is just not very DRY. If you're creating similar resources in multiple accounts, you'll have to specify them in multiple places with different providers. If you want to alter that pattern, you'll have to change it the SAME way EVERYWHERE. Sooner or later, that's a recipe for disaster... but in Terraform-land, it's just how things work.
+
+**_Why the focus on safety?_** Terraform has features (like iterators and modules) that are intended to DRY up your code base. Unfortunately, these features also introduce an element of risk. Sometimes these risks are worth taking... but Metastructure gives you the option of achieving the same results with code generation templates, leaving your generated code as safe as possible. You get to choose your own adventure.
+
+See [The Trouble With Terraform](https://github.com/karmaniverous/metastructure/wiki/The-Trouble-With-Terraform) for more on this topic.
+
+So at a high level, here's what you will find:
+
+- The project root contains all of the configuration and machinery required to support the NPM package and utility scripts as well as functions like DevOps.
+
+- The [`src`](https://github.com/karmaniverous/metastructure-template/tree/main/src) directory contains all of your infrastructure configuration, templates, and infrastructure code. Within the `src` directory...
+
+  - [`metastructure.yml`](https://github.com/karmaniverous/metastructure-template/blob/main/src/metastructure.yml) is the project configuration file that drives the code generation process.
+
+  - [`license.txt`](https://github.com/karmaniverous/metastructure-template/blob/main/src/license.txt) contains the text of a licensing header that will be applied to all of your code files.
+
+  - The [`templates`](https://github.com/karmaniverous/metastructure-template/tree/main/src/templates) directory contains global templates that will apply to every Terraform workspace.
+
+  - The `modules` directory is intended to contain your local Terraform modules. Presently it contains a single module, [`global`](https://github.com/karmaniverous/metastructure-template/tree/main/src/modules/global), whose purpose is to make the contents of your [`metastructure.yml`](https://github.com/karmaniverous/metastructure-template/blob/main/src/metastructure.yml) config file directly accessible from within your Terraform code (your templates already have access to it, of course).
+
+  - Any other directory in `src` reflects a specific Terraform workspace. Each of these directories contains the code generation templates specific to that workspace, your generated code files, and any other artifacts that could be declaratively written rather than generated. Right now these are...
+
+    - [`bootstrap`](https://github.com/karmaniverous/metastructure-template/tree/main/src/bootstrap) - Sets up your AWS Organization, accounts, organizational units, and SSO permissions.
+
+## What's in the Box?
