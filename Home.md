@@ -1,4 +1,4 @@
-!(https://repository-images.githubusercontent.com/825212130/cb1c360e-552b-4df5-89bf-cc072900ea97)
+![](https://repository-images.githubusercontent.com/825212130/cb1c360e-552b-4df5-89bf-cc072900ea97)
 
 > **_Where other tools use special syntax & structure to ENCAPSULATE Terraform code, Metastructure uses a powerful template engine to GENERATE Terraform code._**
 
