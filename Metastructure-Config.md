@@ -22,7 +22,7 @@ Your Metastructure project config serves several purposes:
 
 - It defines key project entities, like AWS accounts & organizational units, applications, and environments, as well as the relationships between them.
 
-- It records key project entity identifiers as described [Config Updates](https://github.com/karmaniverous/metastructure/wiki/Running-Metastructure#config-updates).
+- It records key project entity identifiers as described in [Config Updates](https://github.com/karmaniverous/metastructure/wiki/Running-Metastructure#config-updates).
 
 - It defines your SSO groups, permission sets, and policies, as well as their respective account relationships.
 
@@ -30,9 +30,9 @@ Your Metastructure project config serves several purposes:
 
 - It defines any other data elements that you want to use in your Handlebars templates.
 
-Wherever possible, the config file format will accept data in a condensed form. See [Format Expansion](#format-expansion) above for more information.
+Wherever possible, the config file format will accept data in a condensed form. See [Format Expansion](https://github.com/karmaniverous/metastructure/wiki/Running-Metastructure#format-expansion) for more info.
 
-Metastructure validates defined elements to ensure relational consistency. For example, it will validate that the account key assigned to an application environment actually exists. Feel free to create new elements of any complexity as you see fit, anywhere in the config file. Just know that validating the internal consistency of these elememts is up to you! See `throwif` in [Handlebars Helpers](#handlebars-helpers) below for more information.
+Metastructure validates defined elements to ensure relational consistency. For example, it will validate that the account key assigned to an application environment actually exists. Feel free to create new elements of any complexity as you see fit, anywhere in the config file. Just know that validating the internal consistency of these elememts is up to you! See `throwif` in [Handlebars Helpers](https://github.com/karmaniverous/metastructure/wiki/Handlebars-Templates#handlebars-helpers) for more info.
 
 ## Config Schema
 
@@ -74,7 +74,7 @@ accounts:
     email: karmaniverous+{{#if organization.tokens.namespace}}{{organization.tokens.namespace}}-{{/if}}dev@gmail.com
 ```
 
-Thanks to the [Config Recursion](#config-recursion) feature described above, the `dev` account email will resolve to `karmaniverous+metastructure-001@gmail.com`.
+Thanks to [Config Recursion](https://github.com/karmaniverous/metastructure/wiki/Running-Metastructure#config-recursion), the `dev` account email will resolve to `karmaniverous+metastructure-001@gmail.com`.
 
 Organization tokens can be used throughout your configuration to provide a single source of truth for values that are used in multiple places.
 
