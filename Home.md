@@ -31,7 +31,9 @@ Explore this wiki to learn more!
 
 ## Guiding Principles
 
-After 40 years writing software, I've learned the hard way that a principled approach delivers the best results. If you don't know what good looks like, then how will you know when you've built it?
+> If you don't know what good looks like, then how will you know when you've built it?
+
+After 40 years writing mission-critical software, I've learned the hard way that a principled approach delivers the best results. If you don't know what good looks like, then how will you know when you've built it?
 
 Metastructure is designed to help your code embody these principles:
 
