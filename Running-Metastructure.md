@@ -1,13 +1,13 @@
-##Contents
+## Contents
 
 <!-- toc -->
 
 - [CLI Overrides](#cli-overrides)
 - [Config Expansion](#config-expansion)
-  * [Config Recursion](#config-recursion)
-  * [Format Expansion](#format-expansion)
-  * [CLI Params](#cli-params)
-  * [SSO Reference](#sso-reference)
+  - [Config Recursion](#config-recursion)
+  - [Format Expansion](#format-expansion)
+  - [CLI Params](#cli-params)
+  - [SSO Reference](#sso-reference)
 - [Artifact Generation](#artifact-generation)
 - [Authenticated Execution](#authenticated-execution)
 - [Config Updates](#config-updates)
