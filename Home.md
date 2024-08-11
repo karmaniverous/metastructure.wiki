@@ -1,3 +1,5 @@
+![https://repository-images.githubusercontent.com/825212130/cb1c360e-552b-4df5-89bf-cc072900ea97]
+
 > **_Where other tools use special syntax & structure to ENCAPSULATE Terraform code, Metastructure uses a powerful template engine to GENERATE Terraform code._**
 
 ## Contents
@@ -67,4 +69,4 @@ You are AWESOME! 👊
 
 The best way to help is to clone the [Metastructure Template Repo](https://github.com/karmaniverous/metastructure-template) and start building your own infrastructure with it!
 
-I'd be delighted to help you create new generic patterns and features that can be added to the template implementation.
+Want to add a new generic pattern or feature to the template implementation. [Start a discussion!](https://github.com/karmaniverous/metastructure/discussions)
