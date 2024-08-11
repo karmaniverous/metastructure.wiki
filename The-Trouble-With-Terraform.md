@@ -2,10 +2,13 @@
 
 <!-- toc -->
 
+- [The Trouble With Terraform](#the-trouble-with-terraform)
 - [Terragrunt, Terraspace, etc.](#terragrunt-terraspace-etc)
 - [Metastructure to the Rescue](#metastructure-to-the-rescue)
 
 <!-- tocstop -->
+
+## The Trouble With Terraform
 
 [Terraform](https://www.terraform.io/) encapsulates the [AWS Cloud Control API](https://aws.amazon.com/cloudcontrolapi/). Also other cloud providers, but for now Metastructure focuses on AWS.
 
