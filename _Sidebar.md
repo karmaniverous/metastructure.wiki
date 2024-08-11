@@ -14,4 +14,4 @@
 
 ### Template Repo
 
-[Template Repository](https://github.com/karmaniverous/metastructure/wiki/Template-Repository)
+[About the Template Repo](https://github.com/karmaniverous/metastructure/wiki/About-the-Template-Repo)
