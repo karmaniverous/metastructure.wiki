@@ -185,7 +185,7 @@ If `permission_set` is populated, then there are a few more moving parts, which 
 
 - Metastructure leverages this file to launch a browser window and initiate the SSO login process. You should log in as a user that has access to the indicated permission set.
 
-- The [backend](https://github.com/karmaniverous/metastructure-template/blob/main/src/templates/backend.hbs) and [providers](https://github.com/karmaniverous/metastructure-template/blob/main/src/templates/providers.hbs) templates leverage the same shared config file to provide access to your Terraform state and account resources. [`GH-6`](https://github.com/karmaniverous/metastructure/issues/6)
+- The [`backend`](https://github.com/karmaniverous/metastructure-template/blob/main/src/templates/backend.hbs) and [`providers`](https://github.com/karmaniverous/metastructure-template/blob/main/src/templates/providers.hbs) templates leverage the same shared config file to provide access to your Terraform state and account resources. [`GH-6`](https://github.com/karmaniverous/metastructure/issues/6)
 
 These steps assume code generation has taken place in the indicted workspace with a `permission_set` CLI argument in effect! Otherwise, the shared config file will not be populated, and the `backend` and `providers` files will be configured for key credential access rather than SSO.
 
