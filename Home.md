@@ -5,6 +5,7 @@
 <!-- toc -->
 
 - [Welcome to Metastructure!](#welcome-to-metastructure)
+- [Guiding Principles](#guiding-principles)
 - [So What Next?](#so-what-next)
 - [I ❤️ Metastructure! How Can I Help?](#i-%E2%9D%A4%EF%B8%8F-metastructure-how-can-i-help)
 
@@ -27,6 +28,20 @@ With Metastructure you can...
 Metastructure leverages the tools you already use to do the things you already do... just faster, smaller, and safer.
 
 Explore this wiki to learn more!
+
+## Guiding Principles
+
+After 40 years writing software, I've learned the hard way that a principled approach delivers the best results. If you don't know what good looks like, then how will you know when you've built it?
+
+Metastructure is designed to help your code embody these principles:
+
+- **_Code >> Conduct_** - Your developers should be writing instructions for machines. If they're OPERATING machines, you aren't done yet.
+
+- **_DRY >> WET_** - Don't Repeat Yourself. Ever. If you do, it's a code smell.
+
+- **_Generic Logic + Custom Config >> Custom Logic_** - Generic, config-driven code requires superior architecture. The reverse is also true. What kind of thing do YOU want to build?
+
+- **_Automation >> Encapsulation + Risk_** - You wouldn't let a human employee take a critical risk without at least having the option to double-check his work. How much smarter are your tools?
 
 ## So What Next?
 

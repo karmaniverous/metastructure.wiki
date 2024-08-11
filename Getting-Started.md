@@ -5,9 +5,9 @@
 - [Getting Started](#getting-started)
 - [Assumptions](#assumptions)
 - [Project Structure](#project-structure)
-  - [.metastructure.yml](#metastructureyml)
-  - [Project Config File](#project-config-file)
-  - [`license-checker-config.json`](#license-checker-configjson)
+  * [.metastructure.yml](#metastructureyml)
+  * [Project Config File](#project-config-file)
+  * [`license-checker-config.json`](#license-checker-configjson)
 
 <!-- tocstop -->
 

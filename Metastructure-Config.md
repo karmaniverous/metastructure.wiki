@@ -4,13 +4,13 @@
 
 - [Metastructure Config](#metastructure-config)
 - [Config Schema](#config-schema)
-  - [`organization`](#organization)
-  - [`accounts`](#accounts)
-  - [`organizational_units`](#organizational_units)
-  - [`sso`](#sso)
-  - [`applications`](#applications)
-  - [`terraform`](#terraform)
-  - [`workspaces`](#workspaces)
+  * [`organization`](#organization)
+  * [`accounts`](#accounts)
+  * [`organizational_units`](#organizational_units)
+  * [`sso`](#sso)
+  * [`applications`](#applications)
+  * [`terraform`](#terraform)
+  * [`workspaces`](#workspaces)
 
 <!-- tocstop -->
 
