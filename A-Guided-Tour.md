@@ -30,7 +30,7 @@ See [The Trouble With Terraform](https://github.com/karmaniverous/metastructure/
 
 So at a high level, here's what you will find:
 
-- The project root contains all of the configuration and machinery required to support the NPM package and utility scripts as well as functions like DevOps.
+- The project root contains all of the configuration and machinery required to support the NPM package and utility scripts as well as functions like DevOps. Of key importance is the [`.metastructure.yml`](https://github.com/karmaniverous/metastructure-template/blob/main/.metastructure.yml) file, which tells Metastructure where to find your project config file. More info on that [here](https://github.com/karmaniverous/metastructure/wiki/Getting-Started#metastructureyml).
 
 - The [`src`](https://github.com/karmaniverous/metastructure-template/tree/main/src) directory contains all of your infrastructure configuration, templates, and infrastructure code. Within the `src` directory...
 
