@@ -20,7 +20,7 @@ Elsewhere we discussed the [Design Principles](https://github.com/karmaniverous/
 
 By contrast, the [Metastructure Template Repo](https://github.com/karmaniverous/metastructure-template) is a very SPECIFIC software engineering project. It is highly opinionated with respect to the tools and techniques it uses, and it is designed to be a reference implementation of a very specific kind of infrastructure: one that conforms to the [AWS Well-Architected Framework](https://docs.aws.amazon.com/wellarchitected/latest/framework/welcome.html).
 
-With that understood, here are our design principles. **_The [Metastructure Template Repo](https://github.com/karmaniverous/metastructure-template)_** is...
+With that understood, here are our design principles. The **_[Metastructure Template Repo](https://github.com/karmaniverous/metastructure-template)_** is...
 
 - **_DRY_** − Configurations and logic are written once and only once. Similar logic is encapsulated into generic form and supported by configuration.
 
