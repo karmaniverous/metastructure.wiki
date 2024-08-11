@@ -6,13 +6,13 @@ Metastructure is a command-line tool that works in conjunction with Terraform an
 
 With Metastructure you can...
 
-- **Write a true global configuration.** Manage your entire enterprise from a single YAML file.
+- **_Write a true global configuration._** Manage your entire enterprise from a single YAML file.
 
-- **Actually use SSO in Terraform.** Zero credentials management, ever.
+- **_Actually use SSO in Terraform._** Zero credentials management, ever.
 
-- **Integrate all the things.** Your configuration goes where Terraform can't.
+- **_Integrate all the things._** Your configuration goes where Terraform can't.
 
-- **DRY up your code base.** Because close doesn't count.
+- **_DRY up your code base._** Because close doesn't count.
 
 Metastructure leverages the tools you already use to do the things you already do... just faster, smaller, and safer.
 
