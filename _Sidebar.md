@@ -8,11 +8,11 @@
 
 - [Metastructure to the Rescue](https://github.com/karmaniverous/metastructure/wiki/The-Trouble-With-Terraform#metastructure-to-the-rescue)
 
-[Getting Started](https://github.com/karmaniverous/metastructure/wiki/The-Trouble-With-Terraform)
+[Getting Started](https://github.com/karmaniverous/metastructure/wiki/Getting-Started)
 
-- [Assumptions](https://github.com/karmaniverous/metastructure/wiki/The-Trouble-With-Terraform#assumptions)
+- [Assumptions](https://github.com/karmaniverous/metastructure/wiki/Getting-Started#assumptions)
 
-- [Project Structure](https://github.com/karmaniverous/metastructure/wiki/The-Trouble-With-Terraform#project-structure)
+- [Project Structure](https://github.com/karmaniverous/metastructure/wiki/Getting-Started#project-structure)
 
 ### Template Repo
 
