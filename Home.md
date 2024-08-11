@@ -35,13 +35,13 @@ After 40 years writing software, I've learned the hard way that a principled app
 
 Metastructure is designed to help your code embody these principles:
 
-- **_Code >> Conduct_** - Your developers should be writing instructions for machines. If they're OPERATING machines, you aren't done yet.
+- `Code >> Conduct` - Your developers should be writing instructions for machines. If they're OPERATING machines, you aren't done yet.
 
-- **_DRY >> WET_** - Don't Repeat Yourself. Ever. If you do, it's a code smell.
+- `DRY >> WET` - Don't Repeat Yourself. Ever. If you do, it's a code smell.
 
-- **_Generic Logic + Custom Config >> Custom Logic_** - Generic, config-driven code requires superior architecture. The reverse is also true. What kind of thing do YOU want to build?
+- `Generic Logic + Custom Config >> Custom Logic` - Generic, config-driven code requires superior architecture. The reverse is also true. What kind of thing do YOU want to build?
 
-- **_Automation >> Encapsulation + Risk_** - You wouldn't let a human employee take a critical risk without at least having the option to double-check his work. How much smarter are your tools?
+- `Automation >> Encapsulation + Risk` - You wouldn't let a human employee take a critical risk without at least having the option to double-check his work. How much smarter are your tools?
 
 ## So What Next?
 
