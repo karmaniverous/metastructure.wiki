@@ -15,3 +15,9 @@
 ### Template Repo
 
 [About the Template Repo](https://github.com/karmaniverous/metastructure/wiki/About-the-Template-Repo)
+
+[A Guided Tour](https://github.com/karmaniverous/metastructure/wiki/A-Guided-Tour)
+
+[Setting Up Your Dev Environment](https://github.com/karmaniverous/metastructure/wiki/Setting-Up-Your-Dev-Environment)
+
+[Hello Enterprise!](https://github.com/karmaniverous/metastructure/wiki/Hello-Enterprise)
