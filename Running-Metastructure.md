@@ -5,10 +5,10 @@
 - [Running Metastructure](#running-metastructure)
 - [CLI Overrides](#cli-overrides)
 - [Config Expansion](#config-expansion)
-  * [Config Recursion](#config-recursion)
-  * [Format Expansion](#format-expansion)
-  * [CLI Params](#cli-params)
-  * [SSO Reference](#sso-reference)
+  - [Config Recursion](#config-recursion)
+  - [Format Expansion](#format-expansion)
+  - [CLI Params](#cli-params)
+  - [SSO Reference](#sso-reference)
 - [Artifact Generation](#artifact-generation)
 - [Authenticated Execution](#authenticated-execution)
 - [Config Updates](#config-updates)
@@ -82,7 +82,7 @@ Some notes:
 
 - To negate a CLI argument without overriding it, use `null`.
 
-- CLI argument overrides are performed CLI arguments are validated. After overrides, either `permission_set` or BOTH `assume_role` and `aws_profile` must be non-null.
+- CLI argument overrides are performed BEFORE CLI arguments are validated. After overrides, either `permission_set` or BOTH `assume_role` and `aws_profile` must be non-null.
 
 - You can access resolved CLI arguments in your Handlebars templates at key `cli_params`.
 
