@@ -5,7 +5,7 @@
 <!-- toc -->
 
 - [Welcome to Metastructure!](#welcome-to-metastructure)
-- [Guiding Principles](#guiding-principles)
+- [Design Principles](#design-principles)
 - [So What Next?](#so-what-next)
 - [I ❤️ Metastructure! How Can I Help?](#i-%E2%9D%A4%EF%B8%8F-metastructure-how-can-i-help)
 
@@ -29,7 +29,7 @@ Metastructure leverages the tools you already use to do the things you already d
 
 Explore this wiki to learn more!
 
-## Guiding Principles
+## Design Principles
 
 > **_If you don't know what good looks like, then how will you know when you've built it?_**
 
