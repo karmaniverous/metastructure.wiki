@@ -3,6 +3,7 @@
 <!-- toc -->
 
 - [About the Template Repo](#about-the-template-repo)
+- [Beta Warning!](#beta-warning)
 - [Design Principles](#design-principles)
 - [Getting Started](#getting-started)
 
@@ -13,6 +14,14 @@
 Metastructure is a powerful IDEA, but the tool itself is fairly simple. The real magic is in the templates you create to generate your infrastructure code.
 
 That's what the [Metastructure Template Repo](https://github.com/karmaniverous/metastructure-template) is all about: providing an enterprise-grade reference infrastructure that can serve as a robust starting point for your own projects.
+
+## Beta Warning!
+
+Early days for Metastructure! The tool works perfectly, but the [Metastructure Template Repo](https://github.com/karmaniverous/metastructure-template) is still a work in progress.
+
+If you are reading this notice, there are features described in this documentation that are not yet implemented in the Template Repo, and there are features in the Template Repo that are not yet documented here.
+
+I'll have all that sorted very soon. Meanwhile, if you discover a discrepancy or just have a question, please [open a discussion](https://github.com/karmaniverous/metastructure/discussions)!
 
 ## Design Principles
 
