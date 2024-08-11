@@ -5,9 +5,9 @@
 - [Getting Started](#getting-started)
 - [Assumptions](#assumptions)
 - [Project Structure](#project-structure)
-  * [.metastructure.yml](#metastructureyml)
-  * [Project Config File](#project-config-file)
-  * [`license-checker-config.json`](#license-checker-configjson)
+  - [.metastructure.yml](#metastructureyml)
+  - [Project Config File](#project-config-file)
+  - [`license-checker-config.json`](#license-checker-configjson)
 
 <!-- tocstop -->
 
@@ -30,8 +30,6 @@ Otherwise, you'll want to install it as a global dependency:
 ```bash
 npm i -g metastructure
 ```
-
-In this README, for the sake of simplicity, we'll assume a global installation.
 
 ## Assumptions
 
