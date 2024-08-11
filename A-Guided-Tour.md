@@ -4,7 +4,7 @@
 
 - [A Guided Tour](#a-guided-tour)
 - [The High-Level View](#the-high-level-view)
-- [What's in the Box?](#whats-in-the-box)
+- [Conventions](#conventions)
 
 <!-- tocstop -->
 
@@ -54,4 +54,20 @@ So at a high level, here's what you will find:
 
       - Any other artifacts that could be declaratively written rather than generated with Metastructure.
 
-## What's in the Box?
+As we noted in [Design Principles](https://github.com/karmaniverous/metastructure/wiki/About-the-Template-Repo#design-principles), you could lay out your project differently and Metastructure would still work this fine. But this is how we've done it, and it's a good starting point for you.
+
+## Conventions
+
+As written, the [Metastructure Template Repo](https://github.com/karmaniverous/metastructure-template) expresses a number of conventions worth knowing about.
+
+- The structure is as laid out above. If you change it, you'll have to make corresponding changes to your project config so Metastructure can find your templates and generate your code where it belongs.
+
+- Generated files are prefixed with an underscore (e.g. `_providers.tf`) so they visually sort together in your IDE.
+
+- File names that either have a `.local` extension or contain `.local.` in the file name (e.g. `workspace.local.yml`) are gitignored and will not be persisted to your remote repository. These are intended for local configuration overrides & secrets.
+
+- Files that have the `.template` extension are NOT gitignored, whether or not they contain the `local` token. These will be committed to your remote repository and are intended to be used as templates for local files.
+
+- When you update your project config using the `-u` or `--update` flag (see [Config Updates](https://github.com/karmaniverous/metastructure/wiki/Running-Metastructure#config-updates)), any comments you have added to your config file will be preserved. You can and should take advantage of this feature to document your config liberally!
+
+- All code generation templates contain a header warning developers not to edit the generated file directly. This is not required, but it is a good practice.
