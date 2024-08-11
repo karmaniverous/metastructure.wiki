@@ -5,9 +5,9 @@
 - [Getting Started](#getting-started)
 - [Assumptions](#assumptions)
 - [Project Structure](#project-structure)
-  * [.metastructure.yml](#metastructureyml)
-  * [Project Config File](#project-config-file)
-  * [`license-checker-config.json`](#license-checker-configjson)
+  - [.metastructure.yml](#metastructureyml)
+  - [Project Config File](#project-config-file)
+  - [`license-checker-config.json`](#license-checker-configjson)
 
 <!-- tocstop -->
 
@@ -15,7 +15,7 @@
 
 Metastructure is a Node.js package, so you'll need to have Node.js installed on your system. You can download it [here](https://nodejs.org/) or MUCH better use [NVM](https://www.freecodecamp.org/news/node-version-manager-nvm-install-guide/).
 
-Metastructure expects your Terraform project to be embedded in an NPM package. For best results, just [clone the Metastructure Template](https://github.com/new?template_name=metastructure-template)!
+Metastructure expects your Terraform project to be embedded in an NPM package. For best results, just clone the [Metastructure Template Repo](https://github.com/karmaniverous/metastructure-template)!
 
 If you like, you can install Metastructure as a dev dependency:
 
@@ -55,7 +55,7 @@ configPath: src/metastructure.yml
 
 The purpose of this file is to tell Metastructure where to find your project configuration file, which you can name whatever you like and put wherever you want. The path is relative to the project root, and doesn't even have to be in the same project!
 
-For example, to support testing this repository has a [`.metastructure.yml`](./.metastructure.yml) file that points to a config file in the [Metastructure Template Repo](https://github.com/karmaniverous/metastructure-template).
+For example, to support testing the Metastructure repo has a [`.metastructure.yml`](https://github.com/karmaniverous/metastructure/blob/main/.metastructure.yml) file that points to a config file in the [Metastructure Template Repo](https://github.com/karmaniverous/metastructure-template).
 
 When you run Metastructure, it looks for a `.metastructure.yml` file in the current directory's project root, which points to a config file as described above. All subsequent activity will take place in that config file's project directory.
 
@@ -65,7 +65,7 @@ If your project doesn't have a `.metastructure.yml` file, you can specify your c
 
 As described above, `.metastructure.yml` points to a project config file, which can have any name you like and may not even be in the same project.
 
-The structure of this file is laid out in the [Metastructure Config](#metastructure-config) section below. Any file paths contaned in this file should be relative to its own project root.
+The structure of this file is laid out on the [Metastructure Config](https://github.com/karmaniverous/metastructure/wiki/Metastructure-Config) page. Any file paths contaned in this file should be relative to its own project root.
 
 ### `license-checker-config.json`
 

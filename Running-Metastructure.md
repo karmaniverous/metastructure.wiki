@@ -5,10 +5,10 @@
 - [Running Metastructure](#running-metastructure)
 - [CLI Overrides](#cli-overrides)
 - [Config Expansion](#config-expansion)
-  * [Config Recursion](#config-recursion)
-  * [Format Expansion](#format-expansion)
-  * [CLI Params](#cli-params)
-  * [SSO Reference](#sso-reference)
+  - [Config Recursion](#config-recursion)
+  - [Format Expansion](#format-expansion)
+  - [CLI Params](#cli-params)
+  - [SSO Reference](#sso-reference)
 - [Artifact Generation](#artifact-generation)
 - [Authenticated Execution](#authenticated-execution)
 - [Config Updates](#config-updates)
@@ -171,7 +171,7 @@ To visualize this data object, use the `-d` or `--debug` flag when running Metas
 
 Neither templates nor destination files need be located in any specific directory, so it is perfectly reasonable to collect global templates in a common directory and reference them from multiple workspaces. This is the approach taken in the [Metastructure Template Repo](https://github.com/karmaniverous/metastructure-template).
 
-See the [Handlebars Templates](#handlebars-templates) section below for more information on how to write templates.
+See the [Handlebars Templates](https://github.com/karmaniverous/metastructure/wiki/Handlebars-Templates) page for more information on how to write templates.
 
 ## Authenticated Execution
 

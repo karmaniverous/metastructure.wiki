@@ -4,13 +4,13 @@
 
 - [Metastructure Config](#metastructure-config)
 - [Config Schema](#config-schema)
-  * [`organization`](#organization)
-  * [`accounts`](#accounts)
-  * [`organizational_units`](#organizational_units)
-  * [`sso`](#sso)
-  * [`applications`](#applications)
-  * [`terraform`](#terraform)
-  * [`workspaces`](#workspaces)
+  - [`organization`](#organization)
+  - [`accounts`](#accounts)
+  - [`organizational_units`](#organizational_units)
+  - [`sso`](#sso)
+  - [`applications`](#applications)
+  - [`terraform`](#terraform)
+  - [`workspaces`](#workspaces)
 
 <!-- tocstop -->
 
@@ -22,7 +22,7 @@ Your Metastructure project config serves several purposes:
 
 - It defines key project entities, like AWS accounts & organizational units, applications, and environments, as well as the relationships between them.
 
-- It records key project entity identifiers as described in [Config Updates](#config-updates) below.
+- It records key project entity identifiers as described [Config Updates](https://github.com/karmaniverous/metastructure/wiki/Running-Metastructure#config-updates).
 
 - It defines your SSO groups, permission sets, and policies, as well as their respective account relationships.
 
@@ -86,7 +86,7 @@ Each account object contains the following significant keys:
 
 `id` is the AWS account id. If you add this value manually, Terraform will attempt to import your account and add it to your Organization. It's up to you to ensure the account and your permissions are properly configured to support this operation!
 
-If your project follows the [Metastructure Template Repo](https://github.com/karmaniverous/metastructure-template) pattern, `id` will be populated when you perform a [Config Update](#config-updates).
+If your project follows the [Metastructure Template Repo](https://github.com/karmaniverous/metastructure-template) pattern, `id` will be populated when you perform a [Config Update](https://github.com/karmaniverous/metastructure/wiki/Running-Metastructure#config-updates).
 
 If `id` is populated and you add `action: remove` to the account object, when you run `terraform apply` the account will be removed from your Terraform state and your Organization. If you add `action: destroy`, the account will be removed from your Organization and destroyed. As always, this assumes you have already met the necessary conditions to perform these operations!
 
