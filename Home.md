@@ -67,4 +67,4 @@ You are AWESOME! 👊
 
 The best way to help is to clone the [Metastructure Template Repo](https://github.com/karmaniverous/metastructure-template) and start building your own infrastructure with it!
 
-Want to add a new generic pattern or feature to the template implementation. [Start a discussion!](https://github.com/karmaniverous/metastructure/discussions)
+Want to add a new generic pattern or feature to the template implementation? [Start a discussion](https://github.com/karmaniverous/metastructure/discussions) and I'll help!
