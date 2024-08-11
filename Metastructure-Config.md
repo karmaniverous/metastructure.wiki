@@ -30,7 +30,7 @@ Your Metastructure project config serves several purposes:
 
 - It defines any other data elements that you want to use in your Handlebars templates.
 
-Wherever possible, the config file format will accept data in a condensed form. See [Format Expansion](#format-expansion) above for more information.
+Wherever possible, the config file format will accept data in a condensed form. See [Format Expansion](https://github.com/karmaniverous/metastructure/wiki/Running-Metastructure#format-expansion) for more info.
 
 Metastructure validates defined elements to ensure relational consistency. For example, it will validate that the account key assigned to an application environment actually exists. Feel free to create new elements of any complexity as you see fit, anywhere in the config file. Just know that validating the internal consistency of these elememts is up to you! See `throwif` in [Handlebars Helpers](#handlebars-helpers) below for more information.
 
