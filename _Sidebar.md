@@ -6,7 +6,9 @@
 
 [Getting Started](https://github.com/karmaniverous/metastructure/wiki/Getting-Started)
 
-[Runnung Metastructure](https://github.com/karmaniverous/metastructure/wiki/Running-Metastructure)
+[Running Metastructure](https://github.com/karmaniverous/metastructure/wiki/Running-Metastructure)
+
+[Metastructure Config](https://github.com/karmaniverous/metastructure/wiki/Metastructure-Config)
 
 ### Template Repo
 
