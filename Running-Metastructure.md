@@ -183,7 +183,7 @@ If `permission_set` is populated, then there are a few more moving parts, which 
 
 - The [`shared_config`](https://github.com/karmaniverous/metastructure-template/blob/main/src/templates/shared_config.hbs) template generates an SSO credentials config file at the location specified in your project config file at `workspaces.<workspace>.shared_config_path`.
 
-- Metastructure leverages this file to launch a browser window and initiate the SSO login process. You should log in as a user that has access to the indicted permission set.
+- Metastructure leverages this file to launch a browser window and initiate the SSO login process. You should log in as a user that has access to the indicated permission set.
 
 - The [backend](https://github.com/karmaniverous/metastructure-template/blob/main/src/templates/backend.hbs) and [providers](https://github.com/karmaniverous/metastructure-template/blob/main/src/templates/providers.hbs) templates leverage the same shared config file to provide access to your Terraform state and account resources. [`GH-6`](https://github.com/karmaniverous/metastructure/issues/6)
 
