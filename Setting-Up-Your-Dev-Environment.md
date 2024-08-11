@@ -27,10 +27,10 @@ npm i
 npx install lefthook
 ```
 
-Metastructure is included as a dev dependency in this package, so you can run it with `npx metastructure`. To save yourself a few keystrokes install it globally with:
+Metastructure is included as a dev dependency in this package, so you can run it with `npx metastructure`. To save yourself a few keystrokes, install it globally with:
 
 ```bash
-npm i -g metastructure`
+npm i -g metastructure
 ```
 
 For the sake of simplicity, we'll assume you have done that. Now run this command:
