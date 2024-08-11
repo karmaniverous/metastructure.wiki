@@ -20,17 +20,17 @@ Elsewhere we discussed the [Design Principles](https://github.com/karmaniverous/
 
 By contrast, the [Metastructure Template Repo](https://github.com/karmaniverous/metastructure-template) is a very SPECIFIC software engineering project. It is highly opinionated with respect to the tools and techniques it uses, and it is designed to be a reference implementation of a very specific kind of infrastructure: one that conforms to the [AWS Well-Architected Framework](https://docs.aws.amazon.com/wellarchitected/latest/framework/welcome.html).
 
-With that understood, here are our design principles:
+With that understood, here are our design principles. **_The [Metastructure Template Repo](https://github.com/karmaniverous/metastructure-template)_** is...
 
-- **_The [Metastructure Template Repo](https://github.com/karmaniverous/metastructure-template) is DRY._** Configurations and logic are written once and only once. Similar logic is encapsulated into generic form and supported by configuration.
+- **_DRY_** − Configurations and logic are written once and only once. Similar logic is encapsulated into generic form and supported by configuration.
 
-- **_The [Metastructure Template Repo](https://github.com/karmaniverous/metastructure-template) is CLEAN._** Configurations and logic are expressed in a clear, readable, and maintainable way. The code is well-documented and well-organized.
+- **_CLEAN_** − Configurations and logic are expressed in a clear, readable, and maintainable way. The code is well-documented and well-organized.
 
-- **_The [Metastructure Template Repo](https://github.com/karmaniverous/metastructure-template) is GENERIC._** To the extent that the Template expresses a given feature—like SSO or CloudTrail logging—you should not have to modify the implementation to get it to do what you need. Configuration alone should be sufficient.
+- **_GENERIC_** − To the extent that the Template expresses a given feature—like SSO or CloudTrail logging—you should not have to modify the implementation to get it to do what you need. Configuration alone should be sufficient.
 
-- **_The [Metastructure Template Repo](https://github.com/karmaniverous/metastructure-template) is EXTENSIBLE._** To the extent that the Template does NOT express a given feature, you should have room to add configurable, generic new functionality without breaking existing implementations & features. Configuration alone should be sufficient.
+- **_EXTENSIBLE_** − To the extent that the Template does NOT express a given feature, you should have room to add configurable, generic new functionality without breaking existing implementations & features. Configuration alone should be sufficient.
 
-- **_The [Metastructure Template Repo](https://github.com/karmaniverous/metastructure-template) is COMPREHENSIVE._** To the maximum extent possible, all features required to maintain a secure, compliant, and efficient AWS infrastructure should be included and supported by configuration and automation, specifically including functions like DevOps that exceed the Terraform feature set.
+- **_COMPREHENSIVE_** − To the maximum extent possible, all features required to maintain a secure, compliant, and efficient AWS infrastructure should be included and supported by configuration and automation, specifically including functions like DevOps that exceed the Terraform feature set.
 
 We won't hit these principles every time, but they are the stars we steer by. If you find we've strayed off course, please [raise an issue](https://github.com/karmaniverous/metastructure/issues)!
 
