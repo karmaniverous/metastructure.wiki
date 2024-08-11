@@ -42,8 +42,16 @@ So at a high level, here's what you will find:
 
   - The `modules` directory is intended to contain your local Terraform modules. Presently it contains a single module, [`global`](https://github.com/karmaniverous/metastructure-template/tree/main/src/modules/global), whose purpose is to make the contents of your [`metastructure.yml`](https://github.com/karmaniverous/metastructure-template/blob/main/src/metastructure.yml) config file directly accessible from within your Terraform code (your templates already have access to it, of course).
 
-  - Any other directory in `src` reflects a specific Terraform workspace. Each of these directories contains the code generation templates specific to that workspace, your generated code files, and any other artifacts that could be declaratively written rather than generated. Right now these are...
+  - Any other directory in `src` reflects a specific Terraform workspace. Right now these are...
 
-    - [`bootstrap`](https://github.com/karmaniverous/metastructure-template/tree/main/src/bootstrap) - Sets up your AWS Organization, accounts, organizational units, and SSO permissions.
+    - [`bootstrap`](https://github.com/karmaniverous/metastructure-template/tree/main/src/bootstrap) - Sets up your AWS Organization, accounts, organizational units, and SSO permissions. EVERY workspace directory contains...
+
+      - A [`templates`](https://github.com/karmaniverous/metastructure-template/tree/main/src/bootstrap/templates) directory containing the code generation templates specific to that workspace.
+
+      - [`workspace.local.yml.template`](https://github.com/karmaniverous/metastructure-template/blob/main/src/bootstrap/workspace.local.yml.template) is a template file you can use to create local [Metastructure CLI overrides](https://github.com/karmaniverous/metastructure/wiki/Running-Metastructure#cli-overrides) specific to that workspace.
+
+      - Your generated code files.
+
+      - Any other artifacts that could be declaratively written rather than generated with Metastructure.
 
 ## What's in the Box?
