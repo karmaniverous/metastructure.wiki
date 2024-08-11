@@ -31,7 +31,7 @@ Explore this wiki to learn more!
 
 ## Guiding Principles
 
-> If you don't know what good looks like, then how will you know when you've built it?
+> **_If you don't know what good looks like, then how will you know when you've built it?_**
 
 After 40 years writing mission-critical software, I've learned the hard way that a principled approach delivers the best results. If you don't know what good looks like, then how will you know when you've built it?
 
@@ -44,6 +44,8 @@ Metastructure is designed to help your code embody these principles:
 - `Generic Logic + Custom Config >> Custom Logic` - Generic, config-driven code requires superior architecture. The reverse is also true. What kind of thing do YOU want to build?
 
 - `Automation >> Encapsulation + Risk` - You wouldn't let a human employee take a critical risk without at least having the option to double-check his work. How much smarter are your tools?
+
+See [The Trouble With Terraform](https://github.com/karmaniverous/metastructure/wiki/The-Trouble-With-Terraform) to learn what problems Metastructure solves.
 
 ## So What Next?
 
