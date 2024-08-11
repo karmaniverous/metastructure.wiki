@@ -27,7 +27,7 @@ With Metastructure you can...
 
 Metastructure leverages the tools you already use to do the things you already do... just faster, smaller, and safer.
 
-Explore this wiki to learn more!
+Explore this wiki to learn more, or clone the [Metastructure Template Repo](https://github.com/karmaniverous/metastructure-template) to get started!
 
 ## Design Principles
 
