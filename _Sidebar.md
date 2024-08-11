@@ -6,6 +6,8 @@
 
 - [Terragrunt, Terraspace, etc.](https://github.com/karmaniverous/metastructure/wiki/The-Trouble-With-Terraform#terragrunt-terraspace-etc)
 
+- [Metastructure to the Rescue](https://github.com/karmaniverous/metastructure/wiki/The-Trouble-With-Terraform#metastructure-to-the-rescue)
+
 ### Getting Started
 
 [Template Repository](https://github.com/karmaniverous/metastructure/wiki/Template-Repository)
