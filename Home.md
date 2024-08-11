@@ -6,13 +6,13 @@
 
 - [Welcome to Metastructure!](#welcome-to-metastructure)
 - [So What Next?](#so-what-next)
-- [I Love Metastructure! How Can I Help?](#i-love-metastructure-how-can-i-help)
+- [I ❤️ Metastructure! How Can I Help?](#i-%E2%9D%A4%EF%B8%8F-metastructure-how-can-i-help)
 
 <!-- tocstop -->
 
 ## Welcome to Metastructure!
 
-Metastructure is a command-line tool that works in conjunction with Terraform and all the other things to generate & manage a complex AWS infrastructure.
+Metastructure is a command-line tool that works in conjunction with [Terraform](https://www.terraform.io/) and all the other things to generate & manage a complex AWS infrastructure.
 
 With Metastructure you can...
 
@@ -42,8 +42,10 @@ At the moment...
 
 So stay tuned!
 
-## I Love Metastructure! How Can I Help?
+## I ❤️ Metastructure! How Can I Help?
 
 You are AWESOME! 👊
 
-The best way to help is to clone the [Metastructure Template Repo](https://github.com/karmaniverous/metastructure-template) and start building your own infrastructure with it! I'd be delighted to help you create new generic patterns and features that can be added to the template implementation.
+The best way to help is to clone the [Metastructure Template Repo](https://github.com/karmaniverous/metastructure-template) and start building your own infrastructure with it!
+
+I'd be delighted to help you create new generic patterns and features that can be added to the template implementation.

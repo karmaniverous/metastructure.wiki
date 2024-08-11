@@ -7,7 +7,7 @@
 - [Project Structure](#project-structure)
   * [.metastructure.yml](#metastructureyml)
   * [Project Config File](#project-config-file)
-  * [license-checker-config.json](#license-checker-configjson)
+  * [`license-checker-config.json`](#license-checker-configjson)
 
 <!-- tocstop -->
 
@@ -67,7 +67,7 @@ As described above, `.metastructure.yml` points to a project config file, which 
 
 The structure of this file is laid out in the [Metastructure Config](#metastructure-config) section below. Any file paths contaned in this file should be relative to its own project root.
 
-### license-checker-config.json
+### `license-checker-config.json`
 
 PCI and other compliance standards require that all code files contain a licensing header.
 
