@@ -22,7 +22,7 @@ Your Metastructure project config serves several purposes:
 
 - It defines key project entities, like AWS accounts & organizational units, applications, and environments, as well as the relationships between them.
 
-- It records key project entity identifiers as described in [Config Updates](#config-updates) below.
+- It records key project entity identifiers as described in [Config Updates](https://github.com/karmaniverous/metastructure/wiki/Running-Metastructure#config-updates).
 
 - It defines your SSO groups, permission sets, and policies, as well as their respective account relationships.
 
