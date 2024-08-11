@@ -38,7 +38,7 @@ We won't hit these principles every time, but they are the stars we steer by. If
 
 Metastructure is much more than a package you can just install and forget. It's a powerful tool that enables you to use Terraform in a new way.
 
-So: small surprise, this will take some doing. Follow these steps to get started:
+So small surprise, this will take some doing. Follow these steps to get started:
 
 1. Review [A Guided Tour](https://github.com/karmaniverous/metastructure/wiki/A-Guided-Tour) for an overview of the [Metastructure Template Repo](https://github.com/karmaniverous/metastructure-template): what are its components, why THOSE components, and how are they related?
 
