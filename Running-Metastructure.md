@@ -5,10 +5,10 @@
 - [Running Metastructure](#running-metastructure)
 - [CLI Overrides](#cli-overrides)
 - [Config Expansion](#config-expansion)
-  * [Config Recursion](#config-recursion)
-  * [Format Expansion](#format-expansion)
-  * [CLI Params](#cli-params)
-  * [SSO Reference](#sso-reference)
+  - [Config Recursion](#config-recursion)
+  - [Format Expansion](#format-expansion)
+  - [CLI Params](#cli-params)
+  - [SSO Reference](#sso-reference)
 - [Artifact Generation](#artifact-generation)
 - [Authenticated Execution](#authenticated-execution)
 - [Config Updates](#config-updates)
@@ -236,3 +236,5 @@ If you are developing a new pattern or feature for the [Metastructure Template R
 In this case you should already be using a local [Config Overrides](https://github.com/karmaniverous/metastructure/wiki/Metastructure-Config#config-overrides) file to avoid polluting the Template Repo with your test configurations.
 
 If you run Metastructure with the `-o` or `--update-override` flag, instead of `-u` or `--update-config`, Metastructure will merge the output of the current Terraform workspace with the contents of your config overrides file rather than your project config file, thus preserving the integrity of the template.
+
+See [Template vs Project Mode](https://github.com/karmaniverous/metastructure/wiki/Setting-Up-Your-Dev-Environment#template-vs-project-mode) for more info about managing project config while extending the [Metastructure Template Repo](https://github.com/karmaniverous/metastructure-template).

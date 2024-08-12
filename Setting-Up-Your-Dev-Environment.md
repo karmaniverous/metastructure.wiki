@@ -4,12 +4,12 @@
 
 - [Setting Up Your Dev Environment](#setting-up-your-dev-environment)
 - [Project Scripts](#project-scripts)
-  * [`license`](#license)
-  * [`release`](#release)
+  - [`license`](#license)
+  - [`release`](#release)
 - [Template vs Project Mode](#template-vs-project-mode)
-  * [Config & CLI Overrides](#config--cli-overrides)
-  * [Config Updates](#config-updates)
-  * [Gitignored Files](#gitignored-files)
+  - [Config & CLI Overrides](#config--cli-overrides)
+  - [Config Updates](#config-updates)
+  - [Gitignored Files](#gitignored-files)
 
 <!-- tocstop -->
 
@@ -137,7 +137,7 @@ In TEMPLATE mode, while conducting tests against AWS you will generate Terraform
 
 In PROJECT mode, you want to update your project config directly so your terraform outputs will be persisted to your project repository. In this case, use the `-u` or `--update-config` flag.
 
-See [Config Override Updates](https://github.com/karmaniverous/metastructure/wiki/Metastructure-Config#config-override-updates) for more info.
+See [Config Override Updates](https://github.com/karmaniverous/metastructure/wiki/Running-Metastructure#config-override-updates) for more info.
 
 ### Gitignored Files
 
