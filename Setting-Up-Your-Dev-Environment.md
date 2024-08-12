@@ -1,3 +1,14 @@
+## Contents
+
+<!-- toc -->
+
+- [Setting Up Your Dev Environment](#setting-up-your-dev-environment)
+- [Switching to Project Mode](#switching-to-project-mode)
+
+<!-- tocstop -->
+
+## Setting Up Your Dev Environment
+
 This guide is intended to get you up and running with the [Metastructure Template Repo](https://github.com/karmaniverous/metastructure-template) in your local development environment. It assumes you have a basic understanding of the tools involved and are comfortable with the command line.
 
 The assumption is that you will be working in Visual Studio Code. This is not a hard requirement, but the template contains a set of recommended VS Code extensions that will make your life easier if you use them.
@@ -18,7 +29,11 @@ To get started, install the following tools:
 
 - [Visual Studio Code](https://code.visualstudio.com/Download)
 
-Once you've got all this installed, clone this repo & open it in VS Code. VS Code will ask you if you'd like to install recommended extensions. Do so. If you miss this step, you can install them manually by clicking on the Extensions icon in the sidebar and searching for "Recommended".
+Once you've got all this installed, clone the [Metastructure Template Repo](https://github.com/karmaniverous/metastructure-template) & open it in VS Code.
+
+> If you're just exploring Metastructure, a local clone is fine. If you're building your own infrastructure, you'll be better off creating a new repo using the Metastructure Template Repo as a template. And if you'd like to develop new patters WITHIN the Metastructure Template Repo, fork it!
+
+VS Code will ask you if you'd like to install recommended extensions. Do so. If you miss this step, you can install them manually by clicking on the Extensions icon in the sidebar and searching for "Recommended".
 
 Run the following commands to install package dependencies & git hooks:
 
@@ -83,3 +98,19 @@ If you see this output, congratulations! You've just generated your `bootstrap` 
 If you run into any trouble, please [open a discussion](https://github.com/karmaniverous/metastructure/discussions).
 
 Otherwise, move on to [Hello, Enterprise!](https://github.com/karmaniverous/metastructure/wiki/Hello,-Enterprise!) and follow the instructions to stand up your AWS Organization!
+
+## Switching to Project Mode
+
+The [Metastructure Template Repo](https://github.com/karmaniverous/metastructure-template) has to play two somewhat different roles:
+
+- It is a TEMPLATE under continuous development.
+
+- Once you adopt this template, it becomes your PROJECT, and has slightly different requirements.
+
+In TEMPLATE mode, the project config needs to remain stable unless we make changes to the template itself. Metastructure supports [local project config overrides](https://github.com/karmaniverous/metastructure/wiki/Metastructure-Config#config-overrides) and [workspace CLI overrides](https://github.com/karmaniverous/metastructure/wiki/Running-Metastructure#cli-overrides) so we can test different configurations without persisting those values back to the template repo.
+
+In PROJECT mode, the workspace CLI overrides can still be handy, but you MIGHT want to persist them back to the repo (just remove the `local` token from the file name and update `workspaces.<workspace>.cli_defaults` in your project config). The local project config overrides are no longer necessary... in fact, you should NOT use them, since all of your developers should be working from the same project config!
+
+In TEMPLATE mode, we use [`src/.gitignore`](https://github.com/karmaniverous/metastructure/wiki/Running-Metastructure#cli-overrides) to prevent any generated code from persisting to the remote repo, since these files would persist values from our local test configurations.
+
+In PROJECT mode, you DEFINITELY want to persist generated code to your repo. Version control is your first line of defense against regressions: if your generated contains unexpected changes, you know you have a problem! So once you enter PROJECT mode, you should remove the `src/.gitignore` file.

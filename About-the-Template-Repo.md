@@ -29,9 +29,11 @@ Elsewhere we discussed the [Design Principles](https://github.com/karmaniverous/
 
 By contrast, the [Metastructure Template Repo](https://github.com/karmaniverous/metastructure-template) is a very SPECIFIC software engineering project. It is highly opinionated with respect to the tools and techniques it uses, and it is designed to be a reference implementation of a very specific kind of infrastructure: one that conforms to the [AWS Well-Architected Framework](https://docs.aws.amazon.com/wellarchitected/latest/framework/welcome.html).
 
-You could use Metastructure differently and still satisfy every principle laid out below. Go nuts. But in the real world you have to make choices, and the [Metastructure Template Repo](https://github.com/karmaniverous/metastructure-template) reflects the choices we made.
+You could use Metastructure differently and still satisfy every principle laid out below. Go nuts. But we can't get started without making some choices, so these are the choices I've made.
 
-With that understood, here are our design principles. The **_[Metastructure Template Repo](https://github.com/karmaniverous/metastructure-template)_** is...
+I'm certainly open to suggestions for improvement. [Start a discussion](https://github.com/karmaniverous/metastructure/discussions) if you'd like to share a better idea!
+
+With all that understood, the **_[Metastructure Template Repo](https://github.com/karmaniverous/metastructure-template)_** is...
 
 - **_DRY_** − Configurations and logic are written once and only once. Similar logic is encapsulated into generic form and supported by configuration.
 
@@ -43,7 +45,7 @@ With that understood, here are our design principles. The **_[Metastructure Temp
 
 - **_COMPREHENSIVE_** − To the maximum extent possible, all features required to maintain a secure, compliant, and efficient AWS infrastructure should be included and supported by configuration and automation, specifically including functions like DevOps that exceed the Terraform feature set.
 
-We won't hit these principles every time, but they are the stars we steer by. If you find we've strayed off course, please [raise an issue](https://github.com/karmaniverous/metastructure/issues)!
+We won't hit these principles every time, but they are the stars we'll steer by. If you find we've strayed off course, please [raise an issue](https://github.com/karmaniverous/metastructure/issues)!
 
 ## Getting Started
 

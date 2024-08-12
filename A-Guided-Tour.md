@@ -3,7 +3,7 @@
 <!-- toc -->
 
 - [A Guided Tour](#a-guided-tour)
-- [The High-Level View](#the-high-level-view)
+- [The Big Picture](#the-big-picture)
 - [Conventions](#conventions)
 
 <!-- tocstop -->
@@ -16,9 +16,9 @@ This is an unusual choice for a Terraform project. Terraform itself doesn't requ
 
 So why an NPM package? In brief, because any infrastructure project is about WAY more than Terraform! You need to release version-controlled code according to some well-defined SDLC and perform other tasks that are best managed within the context of SOME kind of package manager.
 
-Since the goal is to produce a reference implementation that you can put to work right out of the box, we've chosen NPM as the box. This way, you can clone the repo, install your dependencies, and start building infrastructure right away!
+Since the goal is to produce a reference implementation that you can put to work right out of the box, I've chosen NPM as the box. This way, you can clone the repo, install your dependencies, and start building infrastructure right away!
 
-## The High-Level View
+## The Big Picture
 
 The whole point of using Terraform is to generate very safe, rather [WET](https://en.wikipedia.org/wiki/Don%27t_repeat_yourself) code from a configuration document and a set of Handlebars templates that are very [DRY](https://en.wikipedia.org/wiki/Don%27t_repeat_yourself) indeed!
 
@@ -54,7 +54,9 @@ So at a high level, here's what you will find:
 
       - Any other artifacts that could be declaratively written rather than generated with Metastructure.
 
-As we noted in [Design Principles](https://github.com/karmaniverous/metastructure/wiki/About-the-Template-Repo#design-principles), you could lay out your project differently and Metastructure would still work this fine. But this is how we've done it, and it's a good starting point for you.
+As noted in [Design Principles](https://github.com/karmaniverous/metastructure/wiki/About-the-Template-Repo#design-principles), you could lay out your project differently and Metastructure would still work this fine. But we can't get started without making some choices, so these are the choices I've made.
+
+I'm certainly open to suggestions for improvement. [Start a discussion](https://github.com/karmaniverous/metastructure/discussions) if you'd like to share a better idea!
 
 ## Conventions
 
@@ -71,3 +73,5 @@ As written, the [Metastructure Template Repo](https://github.com/karmaniverous/m
 - When you update your project config using the `-u` or `--update` flag (see [Config Updates](https://github.com/karmaniverous/metastructure/wiki/Running-Metastructure#config-updates)), any comments you have added to your config file will be preserved. You can and should take advantage of this feature to document your config liberally!
 
 - All code generation templates contain a header warning developers not to edit the generated file directly. This is not required, but it is a good practice.
+
+- As described in [`The Trouble With Terraform`](https://github.com/karmaniverous/metastructure/wiki/The-Trouble-With-Terraform), third-party Terraform templates introduce an element of risk. This is a choice you can make, but it isn't one I want to make for you. So the [Metastructure Template Repo](https://github.com/karmaniverous/metastructure-template) implementation is restricted to native Terraform data sources & resources.
