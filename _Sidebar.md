@@ -12,6 +12,8 @@
 
 [Handlebars Templates](https://github.com/karmaniverous/metastructure/wiki/Handlebars-Templates)
 
+[How To Contribute](https://github.com/karmaniverous/metastructure/wiki/How-To-Contribute)
+
 ### Template Repo
 
 [About the Template Repo](https://github.com/karmaniverous/metastructure/wiki/About-the-Template-Repo)
