@@ -3,6 +3,9 @@
 <!-- toc -->
 
 - [Setting Up Your Dev Environment](#setting-up-your-dev-environment)
+- [Project Scripts](#project-scripts)
+  * [`license`](#license)
+  * [`release`](#release)
 - [Switching to Project Mode](#switching-to-project-mode)
 
 <!-- tocstop -->
@@ -98,6 +101,18 @@ If you see this output, congratulations! You've just generated your `bootstrap` 
 If you run into any trouble, please [open a discussion](https://github.com/karmaniverous/metastructure/discussions).
 
 Otherwise, move on to [Hello, Enterprise!](https://github.com/karmaniverous/metastructure/wiki/Hello,-Enterprise!) and follow the instructions to stand up your AWS Organization!
+
+## Project Scripts
+
+TODO
+
+### `license`
+
+TODO
+
+### `release`
+
+TODO
 
 ## Switching to Project Mode
 
