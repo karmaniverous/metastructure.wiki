@@ -4,13 +4,13 @@
 
 - [Metastructure Config](#metastructure-config)
 - [Config Schema](#config-schema)
-  - [`organization`](#organization)
-  - [`accounts`](#accounts)
-  - [`organizational_units`](#organizational_units)
-  - [`sso`](#sso)
-  - [`applications`](#applications)
-  - [`terraform`](#terraform)
-  - [`workspaces`](#workspaces)
+  * [`organization`](#organization)
+  * [`accounts`](#accounts)
+  * [`organizational_units`](#organizational_units)
+  * [`sso`](#sso)
+  * [`applications`](#applications)
+  * [`terraform`](#terraform)
+  * [`workspaces`](#workspaces)
 - [Config Overrides](#config-overrides)
 
 <!-- tocstop -->
@@ -213,4 +213,4 @@ To support this use case, the `config_override_path` key in your project config 
 
 If this override file exists, Metastructure will deep-merge its contents with your project config file before processing [config expansions](https://github.com/karmaniverous/metastructure/wiki/Running-Metastructure#config-expansion). If the override file does not exist, even if it is specified at `config_override_path`, Metastructure will proceed without error.
 
-See [Switching to Project Mode](https://github.com/karmaniverous/metastructure/wiki/Setting-Up-Your-Dev-Environment#switching-to-project-mode) for more info about managing project config while extending the [Metastructure Template Repo](https://github.com/karmaniverous/metastructure-template).
+See [Template vs Project Mode](https://github.com/karmaniverous/metastructure/wiki/Setting-Up-Your-Dev-Environment#template-vs-project-mode) for more info about managing project config while extending the [Metastructure Template Repo](https://github.com/karmaniverous/metastructure-template).

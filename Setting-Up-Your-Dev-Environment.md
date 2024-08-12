@@ -4,12 +4,12 @@
 
 - [Setting Up Your Dev Environment](#setting-up-your-dev-environment)
 - [Project Scripts](#project-scripts)
-  - [`license`](#license)
-  - [`release`](#release)
-- [Switching to Project Mode](#switching-to-project-mode)
-  - [Config & CLI Overrides](#config--cli-overrides)
-  - [Config Updates](#config-updates)
-  - [Gitignored Files](#gitignored-files)
+  * [`license`](#license)
+  * [`release`](#release)
+- [Template vs Project Mode](#template-vs-project-mode)
+  * [Config & CLI Overrides](#config--cli-overrides)
+  * [Config Updates](#config-updates)
+  * [Gitignored Files](#gitignored-files)
 
 <!-- tocstop -->
 
@@ -117,7 +117,7 @@ TODO
 
 TODO
 
-## Switching to Project Mode
+## Template vs Project Mode
 
 The [Metastructure Template Repo](https://github.com/karmaniverous/metastructure-template) has to play two somewhat different roles:
 
