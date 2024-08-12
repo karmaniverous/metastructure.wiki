@@ -12,6 +12,7 @@
 - [Artifact Generation](#artifact-generation)
 - [Authenticated Execution](#authenticated-execution)
 - [Config Updates](#config-updates)
+- [Config Override Updates](#config-override-updates)
 
 <!-- tocstop -->
 
@@ -29,7 +30,10 @@ Arguments:
 Options:
   -w, --workspace <string>       Workspace name (required).
   -g, --generate                 Generate workspace from config.
-  -u, --update                   Update config from workspace output.
+  -u, --update-config            Update config from workspace output, conflicts
+                                 with --update-override.
+  -o, --update-override          Update config override from workspace output,
+                                 conflicts with --update-config.
   -r, --assume-role <string>     Role to assume on target accounts (requires
                                  --aws-profile, conflicts with
                                  --permission-set).
@@ -213,7 +217,7 @@ Assuming you already have either a `permission_set` or `assume_role` and `aws_pr
 
 ## Config Updates
 
-When you run Metastructure with the `-u` or `--update` flag, Metastructure will merge the output of the current Terraform workspace with the contents of the config file.
+When you run Metastructure with the `-u` or `--update-config` flag, Metastructure will merge the output of the current Terraform workspace with the contents of the config file.
 
 The main purpose of this feature is to write identifiers of key resources (like accounts & OUs) back to the config file. Other templates can then use this information to decide whether to create new resources or import existing ones.
 
@@ -223,4 +227,12 @@ To use this feature:
 
 - Add the template to the relevant workspace's `generators` section in your project config file.
 
-- Run Metastructure with the `-u` or `--update` flag.
+- Run Metastructure with the `-u` or `--update-config` flag.
+
+## Config Override Updates
+
+If you are developing a new pattern or feature for the [Metastructure Template Repo](https://github.com/karmaniverous/metastructure-template), you will need config updates to be available to future Metastructure executions, but will NOT want them written to the shared config file, since these values would have no place in a repository template.
+
+In this case you should already be using a local [Config Overrides](https://github.com/karmaniverous/metastructure/wiki/Metastructure-Config#config-overrides) file to avoid polluting the Template Repo with your test configurations.
+
+If you run Metastructure with the `-o` or `--update-override` flag, instead of `-u` or `--update-config`, Metastructure will merge the output of the current Terraform workspace with the contents of your config overrides file rather than your project config file, thus preserving the integrity of the template.

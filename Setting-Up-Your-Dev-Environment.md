@@ -4,9 +4,12 @@
 
 - [Setting Up Your Dev Environment](#setting-up-your-dev-environment)
 - [Project Scripts](#project-scripts)
-  * [`license`](#license)
-  * [`release`](#release)
+  - [`license`](#license)
+  - [`release`](#release)
 - [Switching to Project Mode](#switching-to-project-mode)
+  - [Config & CLI Overrides](#config--cli-overrides)
+  - [Config Updates](#config-updates)
+  - [Gitignored Files](#gitignored-files)
 
 <!-- tocstop -->
 
@@ -42,7 +45,7 @@ Run the following commands to install package dependencies & git hooks:
 
 ```bash
 npm i
-npx install lefthook
+npx lefthook install
 ```
 
 Metastructure is included as a dev dependency in this package, so you can run it with `npx metastructure`. To save yourself a few keystrokes, install it globally with:
@@ -122,9 +125,21 @@ The [Metastructure Template Repo](https://github.com/karmaniverous/metastructure
 
 - Once you adopt this template, it becomes your PROJECT, and has slightly different requirements.
 
+### Config & CLI Overrides
+
 In TEMPLATE mode, the project config needs to remain stable unless we make changes to the template itself. Metastructure supports [local project config overrides](https://github.com/karmaniverous/metastructure/wiki/Metastructure-Config#config-overrides) and [workspace CLI overrides](https://github.com/karmaniverous/metastructure/wiki/Running-Metastructure#cli-overrides) so we can test different configurations without persisting those values back to the template repo.
 
 In PROJECT mode, the workspace CLI overrides can still be handy, but you MIGHT want to persist them back to the repo (just remove the `local` token from the file name and update `workspaces.<workspace>.cli_defaults` in your project config). The local project config overrides are no longer necessary... in fact, you should NOT use them, since all of your developers should be working from the same project config!
+
+### Config Updates
+
+In TEMPLATE mode, while conducting tests against AWS you will generate Terraform outputs that must be merged with your project configuration. Since you don't want to pollute the template with these values, you should direct these updates to your local project config override using Metastructure's `-o` or `--update-override` flag.
+
+In PROJECT mode, you want to update your project config directly so your terraform outputs will be persisted to your project repository. In this case, use the `-u` or `--update-config` flag.
+
+See [Config Override Updates](https://github.com/karmaniverous/metastructure/wiki/Metastructure-Config#config-override-updates) for more info.
+
+### Gitignored Files
 
 In TEMPLATE mode, we use [`src/.gitignore`](https://github.com/karmaniverous/metastructure/wiki/Running-Metastructure#cli-overrides) to prevent any generated code from persisting to the remote repo, since these files would persist values from our local test configurations.
 

@@ -70,7 +70,7 @@ As written, the [Metastructure Template Repo](https://github.com/karmaniverous/m
 
 - Files that have the `.template` extension are NOT gitignored, whether or not they contain the `local` token. These will be committed to your remote repository and are intended to be used as templates for local files.
 
-- When you update your project config using the `-u` or `--update` flag (see [Config Updates](https://github.com/karmaniverous/metastructure/wiki/Running-Metastructure#config-updates)), any comments you have added to your config file will be preserved. You can and should take advantage of this feature to document your config liberally!
+- When you update your project config using the `-u` or `--update-config` flag (see [Config Updates](https://github.com/karmaniverous/metastructure/wiki/Running-Metastructure#config-updates)), any comments you have added to your config file will be preserved. You can and should take advantage of this feature to document your config liberally!
 
 - All code generation templates contain a header warning developers not to edit the generated file directly. This is not required, but it is a good practice.
 
