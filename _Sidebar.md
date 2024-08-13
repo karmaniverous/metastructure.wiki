@@ -20,6 +20,8 @@
 
 ### Template Repo
 
+[Get It Now!](https://github.com/karmaniverous/metastructure-template)
+
 [About the Template Repo](https://github.com/karmaniverous/metastructure/wiki/About-the-Template-Repo)
 
 [A Guided Tour](https://github.com/karmaniverous/metastructure/wiki/A-Guided-Tour)
