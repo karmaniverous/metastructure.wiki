@@ -41,6 +41,8 @@ Metastructure is designed to help your code embody these principles:
 
 - `DRY >> WET` - Don't Repeat Yourself. Ever. If you do, it's a code smell.
 
+- `SOLID >> !SOLID` - [SOLID](https://en.wikipedia.org/wiki/SOLID) is what good looks like. Period. If you can't apply these principles to your code, that's a DESIGN smell.
+
 - `Generic Logic + Custom Config >> Custom Logic` - Generic, config-driven code requires superior architecture. The reverse is also true. What kind of thing do YOU want to build?
 
 - `Automation >> Encapsulation + Risk` - You wouldn't let a human employee take a critical risk without at least having the option to double-check his work. How much smarter are your tools?

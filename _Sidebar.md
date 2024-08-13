@@ -1,5 +1,9 @@
 [Home](https://github.com/karmaniverous/metastructure/wiki)
 
+[FAQ](https://github.com/karmaniverous/metastructure/wiki/FAQ)
+
+[Help](https://github.com/karmaniverous/metastructure/discussions)
+
 ### Metastructure
 
 [The Trouble With Terraform](https://github.com/karmaniverous/metastructure/wiki/The-Trouble-With-Terraform)
