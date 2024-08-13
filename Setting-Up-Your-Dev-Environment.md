@@ -4,12 +4,12 @@
 
 - [Setting Up Your Dev Environment](#setting-up-your-dev-environment)
 - [Project Scripts](#project-scripts)
-  - [`license`](#license)
-  - [`release`](#release)
+  * [`license`](#license)
+  * [`release`](#release)
 - [Template vs Project Mode](#template-vs-project-mode)
-  - [Config & CLI Overrides](#config--cli-overrides)
-  - [Config Updates](#config-updates)
-  - [Gitignored Files](#gitignored-files)
+  * [Config & CLI Overrides](#config--cli-overrides)
+  * [Config Updates](#config-updates)
+  * [Gitignored Files](#gitignored-files)
 
 <!-- tocstop -->
 

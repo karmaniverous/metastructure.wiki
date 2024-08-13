@@ -8,6 +8,10 @@
   * [`accounts`](#accounts)
   * [`organizational_units`](#organizational_units)
   * [`sso`](#sso)
+    + [`start_url`](#start_url)
+    + [`users`](#users)
+    + [`groups`](#groups)
+    + [`permission_sets`](#permission_sets)
   * [`applications`](#applications)
   * [`terraform`](#terraform)
   * [`workspaces`](#workspaces)
@@ -113,9 +117,62 @@ Each OU object contains the following significant keys:
 
 This section defines the SSO groups, permission sets, and SSO-related policies in your organization.
 
-The SSO section contains the following significant keys:
+The SSO section contains the significant keys laid out in the sections below.
+
+#### `start_url`
 
 `start_url` is the URL of the AWS SSO login page. This is used by the shared config template to generate the SSO credentials file.
+
+#### `users`
+
+`users` is an object whose properties define the SSO users in your organization. Each user is defined by a key, which is used as the User Name of the corresponding resource, and a value, which is an object that defines the user's properties.
+
+Similar to [accounts](#accounts) and [organizational_units](#organizational_units), User objects are "actionable". If you add an `id` key to a User, Metastructure will attempt to import the corresponding [`aws_identitystore_user`](https://registry.terraform.io/providers/hashicorp/aws/latest/docs/resources/identitystore_user) resource. If an `id` already exists and you add `action: remove` or `action: destroy`, Terraform will attempt the corresponding operation.
+
+When you run Metastructure with the `-u`, `--update-config`, `-o`, or `--update-override` flag, Metastructure will update your project config (or override) with ids of created resources.
+
+> _User config values are validated by Metastructure, but the actionable & update behaviors described above are actually IMPLEMENTED in your templates! See the Metastructure Template Repo's [bootstrap workspace SSO template](https://github.com/karmaniverous/metastructure-template/blob/main/src/bootstrap/templates/sso.hbs) for a working example._
+
+User objects also contain SSO Group assignments, which are expanded as described in [Format Expansion](https://github.com/karmaniverous/metastructure/wiki/Running-Metastructure#format-expansion).
+
+Here's an example of this section:
+
+```yaml
+sso:
+  users:
+    # Creates a user for the organization owner. Note the use of Config
+    # Recursion in the user key! For more info see
+    # https://github.com/karmaniverous/metastructure/wiki/Running-Metastructure#config-recursion
+    '{{ organization.tokens.owner }}':
+      # Format Expansion at work here.
+      groups: terraform_admin
+      # These keys are required to create the aws_identitystore_user resource
+      # but are not strictly required by Metastructure. Add whatever keys your
+      # templates need!
+      email: '{{organization.tokens.owner}}@{{organization.tokens.domain}}'
+      display_name: Test User
+      name:
+        given_name: Test
+        family_name: User
+    'john-doe':
+      groups:
+        - terraform_admin
+        - some_other_group
+      email: 'john.doe@{{organization.tokens.domain}}'
+      display_name: John Doe
+      # Format Expansion at work here.
+      name:
+        given_name: John
+        family_name: Doe
+```
+
+Note that while you certainly CAN create & manage your SSO users with Metastructure, most significant organizations SHOULDN'T! Instead, they should use an external identity provider (IdP) like Active Directory or Google Workspace.
+
+In its current form, Metastructure will support that use case just fine... just add any necessary keys to your project config & consume them with your templates. What we do NOT yet have is a working example of this in the [Metastructure Template Repo](https://github.com/karmaniverous/metastructure-template).
+
+So stay tuned! Meanwhile, we'll use the native AWS IdP to demonstrate SSO at [Hello, Enterprise!](https://github.com/karmaniverous/metastructure/wiki/Hello,-Enterprise!)
+
+#### `groups`
 
 `groups` is an object whose properties define the SSO groups in your organization. Each group is defined by a key, which is used to reference the group in other parts of the configuration, and a value, which is an object that defines the group's properties.
 
@@ -148,6 +205,8 @@ sso:
           - audit_log_reader
           - app_log_reader
 ```
+
+#### `permission_sets`
 
 `permission_sets` is an object whose properties define the SSO permission sets in your organization. Each permission set is defined by a key, which is used to reference the permission set in other parts of the configuration, and a value, which is an object that defines the permission set's properties.
 
