@@ -5,10 +5,10 @@
 - [Running Metastructure](#running-metastructure)
 - [CLI Overrides](#cli-overrides)
 - [Config Expansion](#config-expansion)
-  * [Config Recursion](#config-recursion)
-  * [Format Expansion](#format-expansion)
-  * [CLI Params](#cli-params)
-  * [SSO Reference](#sso-reference)
+  - [Config Recursion](#config-recursion)
+  - [Format Expansion](#format-expansion)
+  - [CLI Params](#cli-params)
+  - [SSO Reference](#sso-reference)
 - [Artifact Generation](#artifact-generation)
 - [Authenticated Execution](#authenticated-execution)
 - [Config Updates](#config-updates)
@@ -159,9 +159,9 @@ These include:
 
 - `account_permission_sets`: A map of the permission sets assigned to each account across all groups. This is used by the session authentication engine to select an SSO profile based on the provided permission set.
 
-- `account_policies`: A map of SSO policies assigned to each account via related permission sets. In the Metstructure Template repo, this is used by the [bootstrap workspace SSO template](https://github.com/karmaniverous/metastructure-template/blob/main/src/bootstrap/templates/sso.hbs) to generate the `aws_iam_policy` resources necessary to support the SSO permission sets assigned to each account.
+- `account_policies`: A map of SSO policies assigned to each account via related permission sets. In the Metstructure Template repo, this is used by the [bootstrap workspace SSO template](https://github.com/karmaniverous/metastructure-template/blob/main/src/bootstrap/templates/sso.hbs) to generate the [`aws_iam_policy`](https://registry.terraform.io/providers/hashicorp/aws/latest/docs/resources/iam_policy.html) resources necessary to support the SSO permission sets assigned to each account.
 
-- `group_account_permission_set_policies`: A breakdown of the policies assigned to each permission set, in each account, in each SSO group. In the Metstructure Template repo, this is also used by the [bootstrap workspace SSO template](https://github.com/karmaniverous/metastructure-template/blob/main/src/bootstrap/templates/sso.hbs) to generate the `aws_ssoadmin_account_assignment` resources that link these entities.
+- `group_account_permission_set_policies`: A breakdown of the policies assigned to each permission set, in each account, in each SSO group. In the Metstructure Template repo, this is also used by the [bootstrap workspace SSO template](https://github.com/karmaniverous/metastructure-template/blob/main/src/bootstrap/templates/sso.hbs) to generate the [`aws_ssoadmin_account_assignment`](https://registry.terraform.io/providers/hashicorp/aws/latest/docs/resources/ssoadmin_account_assignment) resources that link these entities.
 
 - `policy_accounts`: The inverse of `account_policies`, this is used by the [bootstrap workspace SSO template](https://github.com/karmaniverous/metastructure-template/blob/main/src/bootstrap/templates/sso.hbs) to prevent a policy from being added to an SSO permission set until it has been created in its parent account.
 
