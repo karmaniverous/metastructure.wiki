@@ -7,5 +7,11 @@
   "editor.formatOnPaste": true,
   "editor.formatOnSave": true,
   "git.autofetch": true,
-  "git.enableSmartCommit": true
+  "git.enableSmartCommit": true,
+  "plantuml.render": "Local",
+  "plantuml.exportFormat": "",
+  "plantuml.diagramsRoot": "diagrams",
+  "plantuml.exportIncludeFolderHeirarchy": false,
+  "plantuml.exportOutDir": "images",
+  "plantuml.exportSubFolder": false
 }

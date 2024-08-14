@@ -1,0 +1,50 @@
+/'
+******************* DO NOT EDIT THIS NOTICE *****************
+This code and all related intellectual property is owned by  
+Veteran Crowd Rewards, LLC. It is not to be disclosed, copied
+or used without written permission.                          
+*************************************************************
+'/
+
+@startuml AWS
+
+' Uncomment the line below for "dark mode" styling
+'!$AWS_DARK = true
+
+!define AWSPuml https://raw.githubusercontent.com/awslabs/aws-icons-for-plantuml/v18.0/dist
+
+' Available services: https://github.com/awslabs/aws-icons-for-plantuml/tree/main/dist
+!include AWSPuml/AWSCommon.puml
+!include AWSPuml/Database/all.puml
+!include AWSPuml/Groups/all.puml
+!include AWSPuml/ManagementGovernance/all.puml
+!include AWSPuml/SecurityIdentityCompliance/all.puml
+!include AWSPuml/Storage/all.puml
+
+' Simplified formatting.
+!include AWSPuml/AWSSimplified.puml
+
+!procedure $GroupColoring($stereo, $border_color=$AWS_FG_COLOR, $background_color=$AWS_BG_COLOR, $border_style="plain")
+  skinparam rectangle<<$stereo>> {
+    StereotypeFontSize 0
+    FontColor  $AWS_FG_COLOR
+    BackgroundColor $background_color
+    BorderColor $border_color
+    BorderStyle $border_style
+    Shadowing false
+    BorderThickness 2
+  }
+!endprocedure
+
+' Organizational Group
+$GroupColoring(OrganizationGroupColoring, $AWSColor(ManagementGovernance), %lighten($AWSColor(ManagementGovernance), 55))
+!define OrganizationGroup(g_alias, g_label="AWS Organization") $AWSDefineGroup(g_alias, g_label, Organizations, OrganizationGroupColoring)
+
+' Organizational Unit Groups
+$GroupColoring(OrganizationalUnitGroupColoring, $AWSColor(ManagementGovernance), %lighten($AWSColor(ManagementGovernance), 90))
+!define OrganizationalUnitGroup(g_alias, g_label="Organizational Unit") $AWSDefineGroup(g_alias, g_label, OrganizationsOrganizationalUnit, OrganizationalUnitGroupColoring)
+
+$GroupColoring(OrganizationalUnitGroupColoringDark, $AWSColor(ManagementGovernance), %lighten($AWSColor(ManagementGovernance), 75))
+!define OrganizationalUnitGroupDark(g_alias, g_label="Organizational Unit") $AWSDefineGroup(g_alias, g_label, OrganizationsOrganizationalUnit, OrganizationalUnitGroupColoringDark)
+
+@enduml
