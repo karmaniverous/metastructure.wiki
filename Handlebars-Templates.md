@@ -42,4 +42,33 @@ Here are some examples:
 
 ## Handlebars Partials
 
-TODO
+A [_Partial_](https://handlebarsjs.com/guide/partials.html#basic-partials) is a Handlebars template that you can include in other templates. This is a powerful feature that allows you to create reusable components in your templates.
+
+Partials take arguments as key-value pairs.
+
+You can declare partials at two levels in your Metastructure config:
+
+- The `partials` key at your configuration root defines global partial you can use anywhere in your project.
+
+- The `workspaces.<workspace>.partials` key defines partials that are specific to a single workspace. A partial defined at this level will override a global partial of the same name.
+
+Either way, a key in the `partials` object is the name with which you will reference the partial in your templates, and the corresponding value is the path to the partial file relative to the project root.
+
+For example, the [Metastructure Template Repo](https://github.com/karmaniverous/metastructure-template) defines a global partial that renders a Terraform provider block. The definition looks like this:
+
+```yml
+partials:
+  provider: src/partials/provider.hbs
+```
+
+This partial is invoked several times within the global [`providers`](https://github.com/karmaniverous/metastructure-template/blob/main/src/templates/providers.hbs) template. Here's one of the invocations:
+
+```hbs
+{{> provider accountKey=this config=../../.}}
+```
+
+The following global partials are currently defined in the [Metastructure Template Repo](https://github.com/karmaniverous/metastructure-template):
+
+- [`header_generated`](https://github.com/karmaniverous/metastructure-template/blob/main/src/partials/header_generated.hbs) - Renders a comment block warning developers not to edit a generated file.
+
+- [`provider`](https://github.com/karmaniverous/metastructure-template/blob/main/src/partials/provider.hbs) - Renders a Terraform provider block.
