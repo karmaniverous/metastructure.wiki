@@ -1,8 +1,4 @@
-[Home](https://github.com/karmaniverous/metastructure/wiki)
-
-[FAQ](https://github.com/karmaniverous/metastructure/wiki/FAQ)
-
-[Help](https://github.com/karmaniverous/metastructure/discussions)
+[Home](https://github.com/karmaniverous/metastructure/wiki) ● [FAQ](https://github.com/karmaniverous/metastructure/wiki/FAQ) ● [Help](https://github.com/karmaniverous/metastructure/discussions)
 
 ### Metastructure
 
