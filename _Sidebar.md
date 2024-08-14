@@ -32,6 +32,8 @@
 
 ### How To...
 
+[Create a New Template](https://github.com/karmaniverous/metastructure/wiki/Create-a-New-Template)
+
 [Create a New Account](https://github.com/karmaniverous/metastructure/wiki/Create-a-New-Account)
 
 [Remove or Delete an Account](https://github.com/karmaniverous/metastructure/wiki/Remove-or-Delete-an-Account)
