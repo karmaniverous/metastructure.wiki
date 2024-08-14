@@ -2,9 +2,24 @@
 
 <!-- toc -->
 
+- [Does Metastructure replace Terraform?](#does-metastructure-replace-terraform)
 - [Why bother with config actions? Why not just remove a resource from the template and let Terraform handle resource destruction?](#why-bother-with-config-actions-why-not-just-remove-a-resource-from-the-template-and-let-terraform-handle-resource-destruction)
 
 <!-- tocstop -->
+
+## Does Metastructure replace Terraform?
+
+Absolutely not!
+
+Metastructure is a template-driven code generator. You can use it to generate all sorts of code, but its primary target is Terraform.
+
+Any significant infrastructure involves a lot of repetition. Many accounts will share a common set of resources, and all can be configured according to a small set of patterns.
+
+Metastructure's job is to capture these patterns into templates. Done right, these templates are generic enough that you never really need to touch the template again unless you need to change the PATTERN.
+
+The Metastructure Template Repo [`bootstrap/accounts`](https://github.com/karmaniverous/metastructure-template/blob/main/src/bootstrap/templates/accounts.hbs) template is a great example. It allows you to add new accounts to your Organization, configure their participation in SSO and Organizational Units, and remove them from your Organization... all from your project config file, and all without touching the tempate or a single line of Terraform code!
+
+So Metastructure dosn't divorce you from Terraform... but it DOES encourage you to write less way less Terraform code, and to structure the code you DO write as generically as possible.
 
 ## Why bother with config actions? Why not just remove a resource from the template and let Terraform handle resource destruction?
 
