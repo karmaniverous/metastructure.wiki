@@ -14,6 +14,8 @@
 
 [How To Contribute](https://github.com/karmaniverous/metastructure/wiki/How-To-Contribute)
 
+[Project](https://github.com/users/karmaniverous/projects/1)
+
 ### Template Repo
 
 [Get It Now!](https://github.com/karmaniverous/metastructure-template)

@@ -5,11 +5,11 @@
 - [Hello, Enterprise!](#hello-enterprise)
 - [The Big Picture](#the-big-picture)
 - [Setting the Stage](#setting-the-stage)
-  * [Create the Master Account](#create-the-master-account)
-  * [Create the `bootstrap-admin` User](#create-the-bootstrap-admin-user)
-  * [Create Resources](#create-resources)
-  * [Switch to SSO & S3 Backend](#switch-to-sso--s3-backend)
-  * [Verify Your Implementation](#verify-your-implementation)
+  - [Create the Master Account](#create-the-master-account)
+  - [Create the `bootstrap-admin` User](#create-the-bootstrap-admin-user)
+  - [Create Resources](#create-resources)
+  - [Switch to SSO & S3 Backend](#switch-to-sso--s3-backend)
+  - [Verify Your Implementation](#verify-your-implementation)
 
 <!-- tocstop -->
 
@@ -139,7 +139,7 @@ Now run:
 metastructure -w bootstrap -g -u terraform init -migrate
 ```
 
-Metastructure will regenerate your code for SSO authentication and open a browser window for you to log in. Your username will be the value you chose for the `owner` token above. As this is your first login, you'll need to recover your password using the account email we used above.
+Metastructure will regenerate your code for SSO authentication and open a browser window for you to log in. Your username will be `test`. As this is your first login, you'll need to recover your password using the account email we used above.
 
 Once you've reset your password, AWS will walk you through MFA setup.
 
