@@ -5,11 +5,11 @@
 - [Hello, Enterprise!](#hello-enterprise)
 - [The Big Picture](#the-big-picture)
 - [Setting the Stage](#setting-the-stage)
-  - [Create the Master Account](#create-the-master-account)
-  - [Create the `bootstrap-admin` User](#create-the-bootstrap-admin-user)
-  - [Create Resources](#create-resources)
-  - [Switch to SSO & S3 Backend](#switch-to-sso--s3-backend)
-  - [Verify Your Implementation](#verify-your-implementation)
+  * [Create the Master Account](#create-the-master-account)
+  * [Create the `bootstrap-admin` User](#create-the-bootstrap-admin-user)
+  * [Create Resources](#create-resources)
+  * [Switch to SSO & S3 Backend](#switch-to-sso--s3-backend)
+  * [Verify Your Implementation](#verify-your-implementation)
 
 <!-- tocstop -->
 

@@ -4,6 +4,7 @@
 
 - [Handlebars Templates](#handlebars-templates)
 - [Handlebars Helpers](#handlebars-helpers)
+- [Handlebars Partials](#handlebars-partials)
 
 <!-- tocstop -->
 
@@ -38,3 +39,7 @@ Here are some examples:
 - [`namify`](https://github.com/karmaniverous/handlebars?tab=readme-ov-file#namify) transforms a string to force it into compatibility with a given naming convention (e.g. an S3 bucket name).
 
 - [`throwif`](https://github.com/karmaniverous/handlebars?tab=readme-ov-file#throwif) will throw an exception if its condition is met, halting template generation & presenting an error message in your console.
+
+## Handlebars Partials
+
+TODO
