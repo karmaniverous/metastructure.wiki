@@ -47,7 +47,7 @@ MA_SETTINGS(Blue, 2, metastructure, rectangle, "Metastructure")
 
 rectangle "<color:blue><color:blue><$terraform>" as terraform
 
-note "<color:red><size:36><b>NOT THIS!\n<color:red><size:18><b>> 10,000 lines" as noteRight
+note "<color:red><size:36><b><i>NOT THIS!\n<color:red><size:18><b><i>> 10,000 lines" as noteRight
 
 folder "Artifacts" as artifacts %lighten("blue", 90) {
     file "<color:blue><$terraform-icon{scale=0.5}>\nmain.hbs" as artifactMain
@@ -81,8 +81,8 @@ templateSso -[hidden]- config : references
 templateRest -[hidden]- config : references
 
 user <-> metastructure : invokes / authenticates
-config <- metastructure : consumes
-templates <-- metastructure : consumes
+config <. metastructure : consumes
+templates <.. metastructure : consumes
 
 metastructure --> artifactCustom : generates
 metastructure --> artifactsReference : generates
@@ -91,7 +91,7 @@ metastructure -[hidden]- artifactSso : generates
 metastructure -[hidden]- artifactRest : generates
 
 metastructure -> terraform : invokes
-terraform --> artifacts : consumes
+terraform ..> artifacts : consumes
 
 terraform -> aws : updates
 
