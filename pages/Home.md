@@ -1,7 +1,5 @@
 > **_Where other tools use special syntax & structure to ENCAPSULATE Terraform code, Metastructure uses a powerful template engine to GENERATE Terraform code._**
 
-![Metastructure in a Nutshell](https://raw.githubusercontent.com/wiki/karmaniverous/metastructure/images/nutshell.png)
-
 ## Contents
 
 <!-- toc -->
@@ -12,6 +10,10 @@
 - [I ❤️ Metastructure! How Can I Help?](#i-%E2%9D%A4%EF%B8%8F-metastructure-how-can-i-help)
 
 <!-- tocstop -->
+
+## In a Nutshell
+
+![Metastructure in a Nutshell](https://raw.githubusercontent.com/wiki/karmaniverous/metastructure/images/nutshell.png)
 
 ## Welcome to Metastructure!
 
