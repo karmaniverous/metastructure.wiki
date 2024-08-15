@@ -4,6 +4,7 @@
 
 <!-- toc -->
 
+- [In a Nutshell](#in-a-nutshell)
 - [Welcome to Metastructure!](#welcome-to-metastructure)
 - [Design Principles](#design-principles)
 - [So What Next?](#so-what-next)
