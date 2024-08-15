@@ -11,6 +11,8 @@
 
 <!-- tocstop -->
 
+![Metastructure in a Nutshell](../images/nutshell.png)
+
 ## Welcome to Metastructure!
 
 Metastructure is a command-line tool that works in conjunction with [Terraform](https://www.terraform.io/) and all the other things to generate & manage a complex AWS infrastructure.

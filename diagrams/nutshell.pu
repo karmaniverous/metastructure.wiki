@@ -1,0 +1,98 @@
+@startuml nutshell
+
+' !include <awslib/AWSCommon>
+' !include <awslib/AWSSimplified>
+' !include <awslib/General/Gear>
+
+!include <material/common>
+!include <material/settings>
+
+' logos: https://github.com/plantuml/plantuml-stdlib/tree/master/logos
+!include <logos/aws>
+!include <logos/terraform>
+!include <logos/terraform-icon>
+!include <logos/handlebars>
+!include <logos/yaml>
+
+left to right direction
+
+skinparam defaultTextAlignment center
+
+hide stereotype
+
+note "<color:green><size:24><b>Write THIS...\n<color:green><b>< 1,000 lines" as noteLeft
+
+folder "Templates" as templates %lighten("orange", 50) {
+    file "<$handlebars{scale=0.5}>\ncustom.hbs" as templateCustom
+
+    rectangle "Reference\nImplementation" as templatesReference {
+        file "<$handlebars{scale=0.5}>\nproviders.hbs" as templateProviders
+        file "<$handlebars{scale=0.5}>\nsso.hbs" as templateSso
+        file "<$handlebars{scale=0.5}>\n..." as templateRest
+
+        templateProviders -[hidden] templateSso
+        templateSso -[hidden] templateRest
+    }
+
+    templateCustom -[hidden] templatesReference
+}
+
+actor "Developer" as user
+
+noteLeft -[hidden]> user
+
+file "<$yaml>\nProject Config" as config
+
+MA_SETTINGS(Blue, 2, metastructure, rectangle, "Metastructure")
+
+rectangle "<color:blue><color:blue><$terraform>" as terraform
+
+note "<color:red><size:24><b>NOT THIS!\n<color:red><b>> 10,000 lines" as noteRight
+
+folder "Artifacts" as artifacts %lighten("blue", 90) {
+    file "<color:blue><$terraform-icon{scale=0.5}>\nmain.hbs" as artifactMain
+    file "<color:blue><$terraform-icon{scale=0.5}>\n_custom.hbs" as artifactCustom
+
+    rectangle "Reference\nImplementation" as artifactsReference {
+        file "<color:blue><$terraform-icon{scale=0.5}>\n_providers.hbs" as artifactProviders
+        file "<color:blue><$terraform-icon{scale=0.5}>\n_sso.hbs" as artifactSso
+        file "<color:blue><$terraform-icon{scale=0.5}>\n..." as artifactRest
+
+        artifactProviders -[hidden] artifactSso
+        artifactSso -[hidden] artifactRest
+    }
+
+    artifactMain -[hidden] artifactCustom
+    artifactCustom -[hidden] artifactsReference
+}
+
+noteRight -[hidden]> artifacts
+
+rectangle "<$aws>" as aws
+
+config <-[#green,thickness=5]- user : <color:green><size:16><b>authors
+templateCustom <-[#green,thickness=5]- user : <color:green><size:16><b>authors
+user -[#green,thickness=5]-> artifactMain : <color:green><size:16><b>authors
+
+templates ..> config : references
+templateCustom -[hidden]- config : references
+templateProviders -[hidden]- config : references
+templateSso -[hidden]- config : references
+templateRest -[hidden]- config : references
+
+user <-> metastructure : invokes / authenticates
+config <- metastructure : consumes
+templates <-- metastructure : consumes
+
+metastructure --> artifactCustom : generates
+metastructure --> artifactsReference : generates
+metastructure -[hidden]- artifactProviders : generates
+metastructure -[hidden]- artifactSso : generates
+metastructure -[hidden]- artifactRest : generates
+
+metastructure -> terraform : invokes
+terraform --> artifacts : consumes
+
+terraform -> aws : updates
+
+@enduml

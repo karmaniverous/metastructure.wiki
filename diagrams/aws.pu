@@ -12,17 +12,16 @@ or used without written permission.
 '!$AWS_DARK = true
 
 !define AWSPuml https://raw.githubusercontent.com/awslabs/aws-icons-for-plantuml/v18.0/dist
+!include AWSPuml/AWSCommon.puml
+!include AWSPuml/AWSSimplified.puml
 
 ' Available services: https://github.com/awslabs/aws-icons-for-plantuml/tree/main/dist
-!include AWSPuml/AWSCommon.puml
 !include AWSPuml/Database/all.puml
+!include AWSPuml/General/all.puml
 !include AWSPuml/Groups/all.puml
 !include AWSPuml/ManagementGovernance/all.puml
 !include AWSPuml/SecurityIdentityCompliance/all.puml
 !include AWSPuml/Storage/all.puml
-
-' Simplified formatting.
-!include AWSPuml/AWSSimplified.puml
 
 !procedure $GroupColoring($stereo, $border_color=$AWS_FG_COLOR, $background_color=$AWS_BG_COLOR, $border_style="plain")
   skinparam rectangle<<$stereo>> {
