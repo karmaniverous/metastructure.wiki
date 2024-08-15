@@ -22,10 +22,10 @@ hide stereotype
 
 note "<color:green><size:36><b>Write THIS...\n<color:green><size:18><b>< 1,000 lines" as noteLeft
 
-folder "Templates" as templates %lighten("orange", 50) {
+folder "Templates" as templates %lighten("orange", 75) {
     file "<$handlebars{scale=0.5}>\ncustom.hbs" as templateCustom
 
-    rectangle "Reference\nImplementation" as templatesReference {
+    rectangle "Reference\nImplementation" as templatesReference %lighten("orange", 50) {
         file "<$handlebars{scale=0.5}>\nproviders.hbs" as templateProviders
         file "<$handlebars{scale=0.5}>\nsso.hbs" as templateSso
         file "<$handlebars{scale=0.5}>\n..." as templateRest
@@ -43,7 +43,7 @@ noteLeft -[hidden]> user
 
 file "<$yaml>\nProject Config" as config
 
-MA_SETTINGS(Blue, 2, metastructure, rectangle, "Metastructure")
+MA_SETTINGS(Blue, 2, metastructure, rectangle, "<size:18><b>Metastructure")
 
 rectangle "<color:blue><color:blue><$terraform>" as terraform
 
@@ -53,7 +53,7 @@ folder "Artifacts" as artifacts %lighten("blue", 90) {
     file "<color:blue><$terraform-icon{scale=0.5}>\nmain.hbs" as artifactMain
     file "<color:blue><$terraform-icon{scale=0.5}>\n_custom.hbs" as artifactCustom
 
-    rectangle "Reference\nImplementation" as artifactsReference {
+    rectangle "Reference\nImplementation" as artifactsReference %lighten("blue", 75) {
         file "<color:blue><$terraform-icon{scale=0.5}>\n_providers.hbs" as artifactProviders
         file "<color:blue><$terraform-icon{scale=0.5}>\n_sso.hbs" as artifactSso
         file "<color:blue><$terraform-icon{scale=0.5}>\n..." as artifactRest
