@@ -11,7 +11,7 @@
 
 <!-- tocstop -->
 
-![Metastructure in a Nutshell](../images/nutshell.png)
+![Metastructure in a Nutshell](https://raw.githubusercontent.com/wiki/karmaniverous/metastructure/images/nutshell.png)
 
 ## Welcome to Metastructure!
 
