@@ -26,6 +26,8 @@ AccountGroup(acctMaster, "Master Account") {
 
     ssoRoles0 <-- ic  : creates
     ssoPolicies0 <-- ssoRoles0 : attaches
+    
+    note right of ic #LightYellow : IAM Identity Center creates & manages the attachment of SSO roles in Organization accounts.
 }
 
 AccountGroup(acctOrg, "Organization Account") {
@@ -45,9 +47,7 @@ user -[#green,thickness=5]--> ssoRole1 : <color:green><size:16><b>assumes
 
 MA_SETTINGS(Blue, 2, metastructure, rectangle, "<size:18><b>Metastructure")
 
-note left of metastructure #LightYellow 
-    SSO policies are defined as templates or artifacts. SSO relationships are specified & policies assigned in Metastructure project config. Standard templates create & attach policies & roles in Organization accounts.
-end note
+note left of metastructure #LightYellow : SSO policies & relationships are defined declaratively in project config and are easily modified or extended. 
 
 ssoUsers <-[#blue,thickness=5] metastructure :  <color:blue><size:16><b>specifies
 metastructure -[#blue,thickness=5]> ssoGroups : <color:blue><size:16><b>specifies
