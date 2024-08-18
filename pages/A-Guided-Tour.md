@@ -6,6 +6,7 @@
 - [The Big Picture](#the-big-picture)
 - [Reference Implementation](#reference-implementation)
   - [Accounts & Organizational Units](#accounts--organizational-units)
+  - [Single Sign-On](#single-sign-on)
 - [Conventions](#conventions)
 
 <!-- tocstop -->
@@ -86,11 +87,11 @@ You can specify, import & manage Organizational Units in the [`organizational_un
 ![AWS SSO Use Cases](https://raw.githubusercontent.com/wiki/karmaniverous/metastructure/images/aws-sso-use-cases.png)
 _AWS SSO Use Cases_
 
-Single Sign-On (SSO) is arguably the most important aspect of AWS Organizations.
+[Single Sign-On](https://aws.amazon.com/what-is/sso/) (SSO) is arguably the most important aspect of AWS Organizations.
 
 In AWS, cross-account permissions are mediated by IAM roles. A user on one account can assume a role on another account, provided the user is granted permission to assume the role on both ends of the relationship. Since this geometry is intrinsically double-ended, in a multi-account environment it can get very complicated, very fast.
 
-IAM Identity Center simplifies this arrangement by abstracting the specification of account & permission relationships away from the provisioning of IAM Roles. If you create the right SSO users, groups, and permission sets with the correct permissions and assign them to the right accounts, Identity Center will automatically create the roles you need in the accounts where they belong.
+[IAM Identity Center](https://docs.aws.amazon.com/singlesignon/latest/userguide/what-is.html) simplifies this arrangement by abstracting the specification of account & permission relationships away from the provisioning of IAM Roles. If you create the right SSO users, groups, and permission sets with the correct permissions and assign them to the right accounts, Identity Center will automatically create the roles you need in the accounts where they belong.
 
 Metastructure simplifies this even further by automating the (still very complex) creation & assignment of SSO users, groups, permission sets, and Organization account policies. So now, all you have to do is:
 
