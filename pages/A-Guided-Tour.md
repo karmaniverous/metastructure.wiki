@@ -4,6 +4,8 @@
 
 - [A Guided Tour](#a-guided-tour)
 - [The Big Picture](#the-big-picture)
+- [Reference Implementation](#reference-implementation)
+  * [Accounts & Organizational Units](#accounts--organizational-units)
 - [Conventions](#conventions)
 
 <!-- tocstop -->
@@ -57,6 +59,26 @@ So at a high level, here's what you will find:
 As noted in [Design Principles](https://github.com/karmaniverous/metastructure/wiki/About-the-Template-Repo#design-principles), you could lay out your project differently and Metastructure would still work this fine. But we can't get started without making some choices, so these are the choices I've made.
 
 I'm certainly open to suggestions for improvement. [Start a discussion](https://github.com/karmaniverous/metastructure/discussions) if you'd like to share a better idea!
+
+## Reference Implementation
+
+As described in [Design Principles](https://github.com/karmaniverous/metastructure/wiki/About-the-Template-Repo#design-principles), the goal of the [Metastructure Template Repo](https://github.com/karmaniverous/metastructure-template) is to serve as a _reference implementation_ of an AWS Organization. This implemetation should embody every element addressed in the [AWS Well-Architected framework](https://docs.aws.amazon.com/wellarchitected/latest/framework/welcome.html), and moreover should be sufficiently generic and extensible that as a developer you can easily ADD new functionaility without having to CHANGE existing functionality.
+
+With respect to the feature set, we have a long way to go. But the design principles are 100% in effect, such that you should be able to add key new features without opening the box on existing templates. And if you [keep in touch](https://github.com/karmaniverous/metastructure/discussions) while you're doing it, I'll use your contributions to bring the reference implementation more in line with the ideal!
+
+Meanwhile, the sections below describe the features that already form part of the reference implementation.
+
+### Accounts & Organizational Units
+
+![Reference Implementation AWS Organization](https://raw.githubusercontent.com/wiki/karmaniverous/metastructure/images/aws-organization.png)
+
+The image above illustrates the accounts & organizational units currently specified in the Metastructure Template Repo [project config](https://github.com/karmaniverous/metastructure-template/blob/main/src/metastructure.yml).
+
+These accounts, organizational units, and the relationships between them are COMPLETELY driven by configuration!
+
+You can specify new accounts (or import existing ones) and manage OU assignments in the [`accounts`](https://github.com/karmaniverous/metastructure/wiki/Metastructure-Config#accounts) section of your project config. The Handlebars template at [`src/bootstrap/templates/accounts.hbs`] generates the Terraform code that creates & manages these accounts.
+
+You can specify, import & manage Organizational Units in the [`organizational_units`](https://github.com/karmaniverous/metastructure/wiki/Metastructure-Config#organizational_units) section of your project config. The Handlebars template at [`src/bootstrap/templates/organizational_units.hbs`] generates the Terraform code that creates & manages these OUs.
 
 ## Conventions
 
