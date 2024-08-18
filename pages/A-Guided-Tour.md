@@ -104,6 +104,12 @@ Metastructure will generate all the Terraform code required to realize these com
 [![Metastructure and AWS SSO](https://raw.githubusercontent.com/wiki/karmaniverous/metastructure/images/sso.png)](https://raw.githubusercontent.com/wiki/karmaniverous/metastructure/images/sso.png)
 _Metastructure and AWS SSO_
 
+#### Current Limitations
+
+The current SSO implementation does not support external identity providers like Google Workspace or Azure AD. It is limited to AWS SSO users & groups.
+
+[This issue](https://github.com/karmaniverous/metastructure-template/issues/8) addresses this requirement. It isn't a heavy lift, so if you need it, please feel free to contribute! Otherwise I'll get to it myself very soon.
+
 ## Conventions
 
 As written, the [Metastructure Template Repo](https://github.com/karmaniverous/metastructure-template) expresses a number of conventions worth knowing about.
