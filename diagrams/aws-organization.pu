@@ -1,0 +1,43 @@
+@startuml aws-organization
+
+!include ./aws.pu
+
+left to right direction
+skinparam defaultTextAlignment center
+hide stereotype
+
+skinparam DefaultBackgroundColor transparent
+
+OrganizationGroup(org, "AWS Organization") {
+    OrganizationsAccount(acctMaster, "Master\nAWS Account", "") #transparent
+
+    OrganizationalUnitGroup(ouInfrastructure, "Infrastructure OU") {
+        OrganizationsAccount(acctSharedServices, "Shared Services\nAWS Account", "") #transparent
+    }
+
+    OrganizationalUnitGroup(ouSecurity, "Security OU") {
+        OrganizationsAccount(acctLogArchive, "Log Archive\nAWS Account", "") #transparent
+    }
+
+    acctMaster -[hidden]-> acctSharedServices
+    acctSharedServices -[hidden]-> acctLogArchive
+
+    OrganizationalUnitGroup(ouWorkloads, "Workloads OU") {
+        OrganizationalUnitGroupDark(ouWorkloadsDev, "Dev Workloads OU") {
+            OrganizationsAccount(acctDev, "Development\nAWS Account", "") #transparent
+        }
+
+        OrganizationalUnitGroupDark(ouWorkloadsTest, "Test Workloads OU") {
+            OrganizationsAccount(acctTest, "Testing\nAWS Account", "") #transparent
+        }
+
+        OrganizationalUnitGroupDark(ouWorkloadsProd, "Prod Workloads OU") {
+            OrganizationsAccount(acctProd, "Production\nAWS Account", "") #transparent
+        }
+
+        ouWorkloadsDev -[hidden]-> ouWorkloadsTest
+        ouWorkloadsTest -[hidden]-> ouWorkloadsProd
+    }
+}
+
+@enduml

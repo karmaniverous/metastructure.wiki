@@ -1,0 +1,58 @@
+@startuml sso
+
+!include ./aws.pu
+
+!include <material/common>
+!include <material/settings>
+
+left to right direction
+skinparam defaultTextAlignment center
+hide stereotype
+
+skinparam DefaultBackgroundColor transparent
+
+AccountGroup(acctMaster, "Master Account") {
+    IdentityCenterGroup(ic, "IAM Identity Center") {
+        AuthenticatedUser(ssoUsers, "SSO Users", "") #transparent
+        Users(ssoGroups, "SSO Groups", "") #transparent
+        VerifiedPermissions(ssoPermissionSets, "Permission Sets", "") #transparent
+
+        ssoUsers -[hidden]- ssoGroups
+        ssoGroups -[hidden]- ssoPermissionSets
+    }
+
+    IdentityAccessManagementRole(ssoRoles0, "SSO Roles", "") #transparent
+    IdentityAccessManagementPermissions(ssoPolicies0, "SSO Policies", "") #transparent
+
+    ssoRoles0 <-- ic  : creates
+    ssoPolicies0 <-- ssoRoles0 : attaches
+}
+
+AccountGroup(acctOrg, "Organization Account") {
+    IdentityAccessManagementRole(ssoRole1, "SSO Roles", "") #transparent
+    IdentityAccessManagementPermissions(ssoPolicies1, "SSO Policies", "") #transparent
+
+    ssoRole1 --> ssoPolicies1 : attaches
+}
+
+ic --> ssoRole1 : creates
+
+User(user, "<color:green><size:16>External User", "") #transparent
+
+ic <-[#green,thickness=5] user : <color:green><size:16><b>authenticates 
+ssoRoles0 <-[#green,thickness=5]- user : <color:green><size:16><b>assumes 
+user -[#green,thickness=5]--> ssoRole1 : <color:green><size:16><b>assumes 
+
+MA_SETTINGS(Blue, 2, metastructure, rectangle, "<size:18><b>Metastructure")
+
+note left of metastructure #LightYellow 
+    SSO policies are defined as templates or artifacts. SSO relationships are specified & policies assigned in Metastructure project config. Standard templates create & attach policies & roles in Organization accounts.
+end note
+
+ssoUsers <-[#blue,thickness=5] metastructure :  <color:blue><size:16><b>specifies
+metastructure -[#blue,thickness=5]> ssoGroups : <color:blue><size:16><b>specifies
+metastructure -[#blue,thickness=5]> ssoPermissionSets : <color:blue><size:16><b>specifies
+metastructure -[#blue,thickness=5]> ssoPolicies0 : <color:blue><size:16><b>specifies
+metastructure -[#blue,thickness=5]> ssoPolicies1 : <color:blue><size:16><b>specifies
+
+@enduml

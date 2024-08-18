@@ -6,22 +6,15 @@ or used without written permission.
 *************************************************************
 '/
 
-@startuml AWS
-
-' Uncomment the line below for "dark mode" styling
-'!$AWS_DARK = true
+@startuml aws
 
 !define AWSPuml https://raw.githubusercontent.com/awslabs/aws-icons-for-plantuml/v18.0/dist
 !include AWSPuml/AWSCommon.puml
 !include AWSPuml/AWSSimplified.puml
 
-' Available services: https://github.com/awslabs/aws-icons-for-plantuml/tree/main/dist
-!include AWSPuml/Database/all.puml
 !include AWSPuml/General/all.puml
-!include AWSPuml/Groups/all.puml
 !include AWSPuml/ManagementGovernance/all.puml
 !include AWSPuml/SecurityIdentityCompliance/all.puml
-!include AWSPuml/Storage/all.puml
 
 !procedure $GroupColoring($stereo, $border_color=$AWS_FG_COLOR, $background_color=$AWS_BG_COLOR, $border_style="plain")
   skinparam rectangle<<$stereo>> {
@@ -35,12 +28,20 @@ or used without written permission.
   }
 !endprocedure
 
+' Account Group
+$GroupColoring(AccountGroupColoring, $AWSColor(ManagementGovernance), %lighten($AWSColor(ManagementGovernance), 90))
+!define AccountGroup(g_alias, g_label="AWS Account") $AWSDefineGroup(g_alias, g_label, OrganizationsAccount, AccountGroupColoring)
+
+' IAC Group
+$GroupColoring(IdentityCenterGroupColoring, $AWSColor(ManagementGovernance), %lighten($AWSColor(ManagementGovernance), 85))
+!define IdentityCenterGroup(g_alias, g_label="IAM Identity Center") $AWSDefineGroup(g_alias, g_label, IAMIdentityCenter, IdentityCenterGroupColoring)
+
 ' Organizational Group
-$GroupColoring(OrganizationGroupColoring, $AWSColor(ManagementGovernance), %lighten($AWSColor(ManagementGovernance), 55))
+$GroupColoring(OrganizationGroupColoring, $AWSColor(ManagementGovernance), %lighten($AWSColor(ManagementGovernance), 90))
 !define OrganizationGroup(g_alias, g_label="AWS Organization") $AWSDefineGroup(g_alias, g_label, Organizations, OrganizationGroupColoring)
 
 ' Organizational Unit Groups
-$GroupColoring(OrganizationalUnitGroupColoring, $AWSColor(ManagementGovernance), %lighten($AWSColor(ManagementGovernance), 90))
+$GroupColoring(OrganizationalUnitGroupColoring, $AWSColor(ManagementGovernance), %lighten($AWSColor(ManagementGovernance), 85))
 !define OrganizationalUnitGroup(g_alias, g_label="Organizational Unit") $AWSDefineGroup(g_alias, g_label, OrganizationsOrganizationalUnit, OrganizationalUnitGroupColoring)
 
 $GroupColoring(OrganizationalUnitGroupColoringDark, $AWSColor(ManagementGovernance), %lighten($AWSColor(ManagementGovernance), 75))

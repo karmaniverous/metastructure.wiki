@@ -1,9 +1,5 @@
 @startuml nutshell
 
-' !include <awslib/AWSCommon>
-' !include <awslib/AWSSimplified>
-' !include <awslib/General/Gear>
-
 !include <material/common>
 !include <material/settings>
 
