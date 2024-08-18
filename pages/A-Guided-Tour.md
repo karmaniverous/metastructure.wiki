@@ -70,7 +70,7 @@ Meanwhile, the sections below describe the features that already form part of th
 
 ### Accounts & Organizational Units
 
-![Reference Implementation AWS Organization](https://raw.githubusercontent.com/wiki/karmaniverous/metastructure/images/aws-organization.png)
+![Reference Implementation Organization Structure](https://raw.githubusercontent.com/wiki/karmaniverous/metastructure/images/aws-organization.png)
 _Reference Implementation Organization Structure_
 
 The image above illustrates the accounts & organizational units currently specified in the Metastructure Template Repo [project config](https://github.com/karmaniverous/metastructure-template/blob/main/src/metastructure.yml).
@@ -80,6 +80,28 @@ These accounts, organizational units, and the relationships between them are COM
 You can specify new accounts (or import existing ones) and manage OU assignments in the [`accounts`](https://github.com/karmaniverous/metastructure/wiki/Metastructure-Config#accounts) section of your project config. The Handlebars template at [`src/bootstrap/templates/accounts.hbs`] generates the Terraform code that creates & manages these accounts.
 
 You can specify, import & manage Organizational Units in the [`organizational_units`](https://github.com/karmaniverous/metastructure/wiki/Metastructure-Config#organizational_units) section of your project config. The Handlebars template at [`src/bootstrap/templates/organizational_units.hbs`] generates the Terraform code that creates & manages these OUs.
+
+### Single Sign-On
+
+![AWS SSO Use Cases](https://raw.githubusercontent.com/wiki/karmaniverous/metastructure/images/aws-sso-use-cases.png)
+_AWS SSO Use Cases_
+
+Single Sign-On (SSO) is arguably the most important aspect of AWS Organizations.
+
+In AWS, cross-account permissions are mediated by IAM roles. A user on one account can assume a role on another account, provided the user is granted permission to assume the role on both ends of the relationship. Since this geometry is intrinsically double-ended, in a multi-account environment it can get very complicated, very fast.
+
+IAM Identity Center simplifies this arrangement by abstracting the specification of account & permission relationships away from the provisioning of IAM Roles. If you create the right SSO users, groups, and permission sets with the correct permissions and assign them to the right accounts, Identity Center will automatically create the roles you need in the accounts where they belong.
+
+Metastructure simplifies this even further by automating the (still very complex) creation & assignment of SSO users, groups, permission sets, and Organization account policies. So now, all you have to do is:
+
+- Efficiently specify your SSO users, groups, permission sets, policies & their respective relationships in the [`sso` section](https://github.com/karmaniverous/metastructure/wiki/Metastructure-Config#sso) of your project config.
+
+- Create [`aws_iam_policy_document`](https://registry.terraform.io/providers/hashicorp/aws/latest/docs/data-sources/iam_policy_document) data sources (like [these](https://github.com/karmaniverous/metastructure-template/tree/main/src/bootstrap/templates/sso_policies)) that lay out the specific permissions you want to assign to your permission sets from the relevant accounts.
+
+Metastructure will generate all the Terraform code required to realize these complex relationships, as illustrated below:
+
+![Metastructure and AWS SSO](https://raw.githubusercontent.com/wiki/karmaniverous/metastructure/images/sso.png)
+_Metastructure and AWS SSO_
 
 ## Conventions
 
