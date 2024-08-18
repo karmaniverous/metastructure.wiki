@@ -5,7 +5,7 @@
 - [A Guided Tour](#a-guided-tour)
 - [The Big Picture](#the-big-picture)
 - [Reference Implementation](#reference-implementation)
-  * [Accounts & Organizational Units](#accounts--organizational-units)
+  - [Accounts & Organizational Units](#accounts--organizational-units)
 - [Conventions](#conventions)
 
 <!-- tocstop -->
@@ -71,6 +71,7 @@ Meanwhile, the sections below describe the features that already form part of th
 ### Accounts & Organizational Units
 
 ![Reference Implementation AWS Organization](https://raw.githubusercontent.com/wiki/karmaniverous/metastructure/images/aws-organization.png)
+_Reference Implementation Organization Structure_
 
 The image above illustrates the accounts & organizational units currently specified in the Metastructure Template Repo [project config](https://github.com/karmaniverous/metastructure-template/blob/main/src/metastructure.yml).
 
