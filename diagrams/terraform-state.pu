@@ -1,0 +1,37 @@
+@startuml terraform-state
+
+!include ./aws.pu
+
+top to bottom direction
+skinparam defaultTextAlignment center
+hide stereotype
+
+AccountGroup(acctMaster, "Master Account") {
+    VerifiedPermissions(permissionSetTerraformAdmin, "SSOTerraformAdmin\nPermission Set", "") #transparent
+    VerifiedPermissions(permissionSetTerraformDeployment, "SSOTerraformDeployment\nPermission Set", "") #transparent
+}
+
+note left of acctMaster : Policy attachments defined in <b>sso</b> template.
+
+AccountGroup(acctSharedServices, "Shared Services Account") {
+    IdentityAccessManagementPermissions(policyTerraformStateWriter, "SSOTerraformStateWriter\nPolicy", "") #transparent
+    note right of policyTerraformStateWriter : Equivalent policy added all accounts by <b>sso</b> template.
+
+    SimpleStorageServiceBucket(s3State, "namespace-000-terraform-state\nS3 Bucket", "") #transparent
+    note left of s3State : Versioning enabled
+
+    SimpleStorageServiceBucket(s3StateAccessLog, "namespace-000-shared-services-s3-access-logs\nS3 Bucket", "") #transparent
+    note left of s3StateAccessLog : Defined in <b>s3_access_logs</b> template
+
+    s3State --> s3StateAccessLog : logs access
+
+    DynamoDBTable(dbStateLock, "terraform-state-lock\nDynamoDB Table", "") #transparent
+
+    policyTerraformStateWriter --> s3State : mediates access
+    policyTerraformStateWriter --> dbStateLock : mediates access
+}
+
+permissionSetTerraformAdmin <-- policyTerraformStateWriter : attached to
+permissionSetTerraformDeployment <-- policyTerraformStateWriter : attached to
+
+@enduml

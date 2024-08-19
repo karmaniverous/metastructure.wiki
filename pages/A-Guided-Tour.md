@@ -6,6 +6,7 @@
 - [The Big Picture](#the-big-picture)
 - [Reference Implementation](#reference-implementation)
   - [Accounts & Organizational Units](#accounts--organizational-units)
+  - [Terraform State](#terraform-state)
   - [Single Sign-On](#single-sign-on)
     - [Groups](#groups)
     - [Permission Sets](#permission-sets)
@@ -87,6 +88,34 @@ These accounts, key accounts, organizational units, and the relationships betwee
 You can specify new accounts (or import existing ones) and manage OU assignments in the [`accounts`](https://github.com/karmaniverous/metastructure/wiki/Metastructure-Config#accounts) section of your project config. The Handlebars template at [`src/bootstrap/templates/accounts.hbs`] generates the Terraform code that creates & manages these accounts.
 
 You can specify, import & manage Organizational Units in the [`organizational_units`](https://github.com/karmaniverous/metastructure/wiki/Metastructure-Config#organizational_units) section of your project config. The Handlebars template at [`src/bootstrap/templates/organizational_units.hbs`] generates the Terraform code that creates & manages these OUs.
+
+### Terraform State
+
+Resources related to Terraform state are defined in [`src/bootstrap/state.tf`](https://github.com/karmaniverous/metastructure-template/blob/main/src/bootstrap/state.tf).
+
+Note that this is a simple Terraform file, not a Handlebars template! The resources defined here are unique, so do not need to be defied across accounts. Also, resource names are generated from tokens passed into the [`global` configuration module](https://github.com/karmaniverous/metastructure-template/tree/main/src/modules/global) from the project config.
+
+**This is an importan example of Metastructure's flexibility!** You CAN define resources in Handlebars templates, but you don't strictly HAVE to unless you gain a useful efficiency by doing so.
+
+Note also that these resources are defined in the `terraform_state` key account. In the current configuration, this resolves to the Shared Services account. This assignment could be changed simply by setting the `terraform_state` key account assignment in the project config to a different value. The names of these resources can be changed by altering the token values at `terraform.state`.
+
+```yml
+organization:
+  key_accounts:
+    # Change this value to assign Terraform state to a different account.
+    terraform_state: shared_services
+terraform:
+  # Change these values to rename Terraform state resources.
+  state:
+    bucket: '{{organization.tokens.namespace}}-terraform-state'
+    key: terraform.tfstate
+    lock_table: terraform-state-lock
+```
+
+All of these configurations, plus interactions with other templates, produce the resources illustrated below:
+
+[![Terraform state resources](https://raw.githubusercontent.com/wiki/karmaniverous/metastructure/images/terraform-state.png)](https://raw.githubusercontent.com/wiki/karmaniverous/metastructure/images/terraform-state.png)
+_Terraform state resources_
 
 ### Single Sign-On
 

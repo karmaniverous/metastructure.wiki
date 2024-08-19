@@ -12,9 +12,11 @@ or used without written permission.
 !include AWSPuml/AWSCommon.puml
 !include AWSPuml/AWSSimplified.puml
 
+!include AWSPuml/Database/all.puml
 !include AWSPuml/General/all.puml
 !include AWSPuml/ManagementGovernance/all.puml
 !include AWSPuml/SecurityIdentityCompliance/all.puml
+!include AWSPuml/Storage/all.puml
 
 !procedure $GroupColoring($stereo, $border_color=$AWS_FG_COLOR, $background_color=$AWS_BG_COLOR, $border_style="plain")
   skinparam rectangle<<$stereo>> {
