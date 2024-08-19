@@ -141,6 +141,13 @@ See [Config Override Updates](https://github.com/karmaniverous/metastructure/wik
 
 ### Gitignored Files
 
-In TEMPLATE mode, we use [`src/.gitignore`](https://github.com/karmaniverous/metastructure/wiki/Running-Metastructure#cli-overrides) to prevent any generated code from persisting to the remote repo, since these files would persist values from our local test configurations.
+In TEMPLATE mode, add the following `.gitignore` file to the [`src`](https://github.com/karmaniverous/metastructure/tree/main/src) directory to prevent itself and any generated code from persisting to the remote repo, since these files would persist values from our local test configurations:
+
+`src/.gitignore`
+```gitignore
+.gitignore
+_*
+_*.*
+```
 
 In PROJECT mode, you DEFINITELY want to persist generated code to your repo. Version control is your first line of defense against regressions: if your generated contains unexpected changes, you know you have a problem! So once you enter PROJECT mode, you should remove the `src/.gitignore` file.
