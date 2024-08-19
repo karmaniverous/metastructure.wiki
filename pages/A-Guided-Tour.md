@@ -116,7 +116,7 @@ All of these configurations, plus interactions with other templates, produce the
 
 [<img alt="Terraform state resources" src="https://raw.githubusercontent.com/wiki/karmaniverous/metastructure/images/terraform-state.png" height="400">](https://raw.githubusercontent.com/wiki/karmaniverous/metastructure/images/terraform-state.png)
 
-_Terraform state resources_
+_Terraform state resources (click to zoom)_
 
 ### Single Sign-On
 
