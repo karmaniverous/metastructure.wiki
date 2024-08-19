@@ -115,6 +115,7 @@ terraform:
 All of these configurations, plus interactions with other templates, produce the resources illustrated below:
 
 [![Terraform state resources](https://raw.githubusercontent.com/wiki/karmaniverous/metastructure/images/terraform-state.png)](https://raw.githubusercontent.com/wiki/karmaniverous/metastructure/images/terraform-state.png)
+
 _Terraform state resources_
 
 ### Single Sign-On
