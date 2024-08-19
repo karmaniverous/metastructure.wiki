@@ -46,7 +46,7 @@ Metastructure addresses Terraform's issues from a different direction.
 
 ---
 
-Once you've generated your code, there it is: Terraform code, in all its WET glory! (You know: not DRY. 🤣) It leverages whatever features you built into your templates, and is hooked into the same linters & IDE extensions you already use.
+Once you've generated your code, there it is: Terraform code, in all its WET glory! It leverages whatever features you built into your templates, and is hooked into the same linters & IDE extensions you already use.
 
 BUT...
 
