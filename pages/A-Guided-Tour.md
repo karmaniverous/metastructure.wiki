@@ -5,8 +5,12 @@
 - [A Guided Tour](#a-guided-tour)
 - [The Big Picture](#the-big-picture)
 - [Reference Implementation](#reference-implementation)
-  - [Accounts & Organizational Units](#accounts--organizational-units)
-  - [Single Sign-On](#single-sign-on)
+  * [Accounts & Organizational Units](#accounts--organizational-units)
+  * [Single Sign-On](#single-sign-on)
+    + [Groups](#groups)
+    + [Permission Sets](#permission-sets)
+    + [Customer Managed Policies](#customer-managed-policies)
+    + [Current Limitations](#current-limitations)
 - [Conventions](#conventions)
 
 <!-- tocstop -->
@@ -103,6 +107,33 @@ Metastructure will generate all the Terraform code required to realize these com
 
 [![Metastructure and AWS SSO](https://raw.githubusercontent.com/wiki/karmaniverous/metastructure/images/sso.png)](https://raw.githubusercontent.com/wiki/karmaniverous/metastructure/images/sso.png)
 _Metastructure and AWS SSO_
+
+#### Groups
+
+The following SSO Groups are currently configured in the [Metastructure Template Repo](https://github.com/karmaniverous/metastructure-template) reference implementation:
+
+| Group                 | Description                                                                               | Permission Sets       | Accounts |
+| --------------------- | ----------------------------------------------------------------------------------------- | --------------------- | -------- |
+| `TerraformAdmin`      | Terraform administrators can create & manage all resources in all accounts.               | `TerraformAdmin`      | ALL      |
+| `TerraformDeployment` | Terraform deployment users can create & manage all unprotected resources in all accounts. | `TerraformDeployment` | ALL      |
+
+#### Permission Sets
+
+The following SSO Permission Sets are currently configured in the [Metastructure Template Repo](https://github.com/karmaniverous/metastructure-template) reference implementation. Policies marked with `*` are AWS Managed Policies and are not defined withn the implementation:
+
+| Permission Set        | Description                                                 | Policies                                                 |
+| --------------------- | ----------------------------------------------------------- | -------------------------------------------------------- |
+| `TerraformAdmin`      | Permits creation & management of all resources.             | `*AdministratorAccess`<br>`SSOTerraformStateWriter`      |
+| `TerraformDeployment` | Permits creation & management of all unprotected resources. | `SSOTerraformStateWriter`<br>`UnprotectedResourceWriter` |
+
+#### Customer Managed Policies
+
+The following Customer Managed Policies are currently configured in the [Metastructure Template Repo](https://github.com/karmaniverous/metastructure-template) reference implementation. These policies are created in Organization accounts as specified in the Permission Set, Group & Account relationships specified above:
+
+| Policy                      | Description                                                                                                                                                                                                                                                             |
+| --------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `SSOTerraformStateWriter`   | Permits writing to the Terraform state bucket & state lock table.                                                                                                                                                                                                       |
+| `UnprotectedResourceWriter` | Permits creation & management of unprotected resources. _This policy document's [current implementation](https://github.com/karmaniverous/metastructure-template/blob/main/src/bootstrap/_sso_unprotected_resource_writer.tf) is a placeholder and requires more work!_ |
 
 #### Current Limitations
 
