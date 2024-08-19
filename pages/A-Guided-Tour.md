@@ -121,7 +121,8 @@ _Terraform state resources (click to zoom)_
 ### Single Sign-On
 
 [![AWS SSO Use Cases](https://raw.githubusercontent.com/wiki/karmaniverous/metastructure/images/aws-sso-use-cases.png)](https://raw.githubusercontent.com/wiki/karmaniverous/metastructure/images/aws-sso-use-cases.png)
-_AWS SSO Use Cases_
+
+_AWS SSO Use Cases (click to zoom)_
 
 [Single Sign-On](https://aws.amazon.com/what-is/sso/) (SSO) is arguably the most important aspect of AWS Organizations.
 
@@ -138,7 +139,8 @@ Metastructure simplifies this even further by automating the (still very complex
 Metastructure will generate all the Terraform code required to realize these complex relationships, as illustrated below:
 
 [![Metastructure and AWS SSO](https://raw.githubusercontent.com/wiki/karmaniverous/metastructure/images/sso.png)](https://raw.githubusercontent.com/wiki/karmaniverous/metastructure/images/sso.png)
-_Metastructure and AWS SSO_
+
+_Metastructure and AWS SSO (click to zoom)_
 
 #### Groups
 
