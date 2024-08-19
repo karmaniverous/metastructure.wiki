@@ -11,12 +11,18 @@ skinparam DefaultBackgroundColor transparent
 OrganizationGroup(org, "AWS Organization") {
     OrganizationsAccount(acctMaster, "Master\nAWS Account", "") #transparent
 
+    note top of acctMaster: <b>master</b> key account
+
     OrganizationalUnitGroup(ouInfrastructure, "Infrastructure OU") {
         OrganizationsAccount(acctSharedServices, "Shared Services\nAWS Account", "") #transparent
+
+        note top of acctSharedServices: <b>terraform_state</b> key account
     }
 
     OrganizationalUnitGroup(ouSecurity, "Security OU") {
         OrganizationsAccount(acctLogArchive, "Log Archive\nAWS Account", "") #transparent
+
+        note top of acctLogArchive: <b>log_archive</b> key account
     }
 
     acctMaster -[hidden]-> acctSharedServices

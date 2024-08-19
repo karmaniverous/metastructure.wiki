@@ -80,7 +80,9 @@ _Reference Implementation Organization Structure_
 
 The image above illustrates the accounts & organizational units currently specified in the Metastructure Template Repo [project config](https://github.com/karmaniverous/metastructure-template/blob/main/src/metastructure.yml).
 
-These accounts, organizational units, and the relationships between them are COMPLETELY driven by configuration!
+In addition to creating _physical accounts_, Metastructure also designates specific physical accounts as _key accounts_ for specific functions. For example, Terraform state is located in the `terraform_state` key account, which could be assigned to any physical account. These assignments are made in project config at `organization.key_accounts`.
+
+These accounts, key accounts, organizational units, and the relationships between them are COMPLETELY driven by configuration!
 
 You can specify new accounts (or import existing ones) and manage OU assignments in the [`accounts`](https://github.com/karmaniverous/metastructure/wiki/Metastructure-Config#accounts) section of your project config. The Handlebars template at [`src/bootstrap/templates/accounts.hbs`] generates the Terraform code that creates & manages these accounts.
 
