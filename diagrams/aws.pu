@@ -1,11 +1,3 @@
-/'
-******************* DO NOT EDIT THIS NOTICE *****************
-This code and all related intellectual property is owned by  
-Veteran Crowd Rewards, LLC. It is not to be disclosed, copied
-or used without written permission.                          
-*************************************************************
-'/
-
 @startuml aws
 
 !define AWSPuml https://raw.githubusercontent.com/awslabs/aws-icons-for-plantuml/v18.0/dist
